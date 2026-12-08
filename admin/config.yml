@@ -1,0 +1,233 @@
+# =====================================================================
+#  Espace administrateur World Media Sport (Decap CMS)
+#  Seule ligne à modifier : "repo" ci-dessous (voir GUIDE-ADMIN.md)
+# =====================================================================
+local_backend: true
+backend:
+  name: github
+  repo: tarikamallah2-lab/world-media-sport     # dépôt GitHub du site
+  branch: main
+  base_url: https://api.netlify.com             # connexion GitHub via Netlify (ne pas modifier)
+  commit_messages:
+    update: "Admin : mise à jour de {{collection}}"
+
+locale: fr
+site_url: https://acasport.xyz
+display_url: https://acasport.xyz
+logo_url: /videos/01-verifier-image.jpg
+
+# Images et fichiers envoyés depuis l'admin
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+
+  # ------------------------------------------------------------------ ARTICLES
+  - name: articles
+    label: "📰 Articles"
+    editor: { preview: false }
+    files:
+      - name: articles
+        label: "Tous les articles"
+        file: content/articles.json
+        fields:
+          - name: items
+            label: "Articles (le plus récent s'affiche en premier)"
+            label_singular: "article"
+            widget: list
+            summary: "{{fields.date}} — {{fields.title_fr}}"
+            collapsed: true
+            add_to_top: true
+            fields:
+              - { name: title_fr, label: "Titre (français)", widget: string }
+              - { name: id, label: "Adresse de l'article (sans espaces ni accents, ex. conseils-mercato)", widget: string, pattern: ['^[a-z0-9-]+$', "Lettres minuscules, chiffres et tirets uniquement"] }
+              - { name: published, label: "Publié sur le site", widget: boolean, default: true }
+              - { name: date, label: "Date", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
+              - name: cat
+                label: "Thème"
+                widget: select
+                default: news
+                # liste des thèmes, réutilisée plus bas (*themes)
+                options: &themes
+                  - { label: "Photographie", value: photo }
+                  - { label: "Prise de vue", value: camera }
+                  - { label: "Montage", value: edit }
+                  - { label: "Vérification", value: verif }
+                  - { label: "Données", value: data }
+                  - { label: "Vidéo", value: video }
+                  - { label: "Numérique", value: digital }
+                  - { label: "Sécurité", value: secu }
+                  - { label: "Écriture", value: writing }
+                  - { label: "Audio", value: audio }
+                  - { label: "Actualités", value: news }
+              - { name: author, label: "Auteur", widget: string, required: false, default: "La rédaction World Media Sport" }
+              - { name: image, label: "Image de couverture (facultatif)", widget: image, required: false }
+              - { name: summary_fr, label: "Résumé (français, 1 à 2 phrases)", widget: text }
+              - { name: body_fr, label: "Texte de l'article (français)", widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image] }
+              - { name: title_ar, label: "العنوان — Titre (arabe)", widget: string, required: false, hint: "Laissé vide : le texte français s'affiche sur la version arabe." }
+              - { name: summary_ar, label: "الملخص — Résumé (arabe)", widget: text, required: false }
+              - { name: body_ar, label: "النص — Texte (arabe)", widget: markdown, required: false, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image] }
+
+  # ------------------------------------------------------------------ VIDÉOS
+  - name: videos
+    label: "🎬 Vidéos"
+    editor: { preview: false }
+    files:
+      - name: videos
+        label: "Toutes les vidéos"
+        file: content/videos.json
+        fields:
+          - name: items
+            label: "Vidéos (l'ordre ici = l'ordre de la galerie)"
+            label_singular: "vidéo"
+            widget: list
+            summary: "{{fields.title_fr}}"
+            collapsed: true
+            fields:
+              - { name: title_fr, label: "Titre (français)", widget: string }
+              - { name: featured, label: "À la une sur l'accueil (une seule vidéo)", widget: boolean, default: false, required: false }
+              - { name: cat, label: "Thème", widget: select, options: *themes, default: verif }
+              - { name: youtube, label: "Lien ou code YouTube (recommandé)", widget: string, required: false, hint: "Collez le lien complet, ex. https://www.youtube.com/watch?v=AbC123xyz" }
+              - { name: file, label: "OU fichier vidéo .mp4 (fichiers légers uniquement)", widget: file, required: false }
+              - { name: poster, label: "Image d'aperçu (facultatif avec YouTube)", widget: image, required: false }
+              - { name: lang, label: "Langue parlée dans la vidéo", widget: select, required: false, default: fr, options: [{ label: "Français", value: fr }, { label: "Arabe", value: ar }, { label: "Sans parole", value: "" }] }
+              - { name: desc_fr, label: "Description (français)", widget: string }
+              - { name: title_ar, label: "العنوان — Titre (arabe)", widget: string, required: false }
+              - { name: desc_ar, label: "الوصف — Description (arabe)", widget: string, required: false }
+
+  # ------------------------------------------------------------------ E-LEARNING
+  - name: elearning
+    label: "🎓 E-learning"
+    editor: { preview: false }
+    files:
+      - name: elearning
+        label: "Modules d'e-learning"
+        file: content/elearning.json
+        fields:
+          - name: items
+            label: "Modules"
+            label_singular: "module"
+            widget: list
+            summary: "{{fields.title_fr}}"
+            collapsed: true
+            fields:
+              - { name: title_fr, label: "Titre du module (français)", widget: string }
+              - { name: id, label: "Identifiant (ne plus le changer après publication : il sert à mémoriser la progression)", widget: string, pattern: ['^[a-z0-9-]+$', "Lettres minuscules, chiffres et tirets uniquement"] }
+              - { name: cat, label: "Thème", widget: select, options: *themes }
+              - { name: desc_fr, label: "Description (français)", widget: string }
+              - { name: title_ar, label: "العنوان — Titre (arabe)", widget: string, required: false }
+              - { name: desc_ar, label: "الوصف — Description (arabe)", widget: string, required: false }
+              - name: lessons
+                label: "Leçons"
+                label_singular: "leçon"
+                widget: list
+                summary: "{{fields.title_fr}}"
+                collapsed: true
+                fields:
+                  - { name: title_fr, label: "Titre de la leçon (français)", widget: string }
+                  - { name: youtube, label: "Vidéo YouTube (lien, facultatif)", widget: string, required: false }
+                  - { name: file, label: "OU fichier vidéo .mp4 (facultatif)", widget: file, required: false }
+                  - { name: body_fr, label: "Contenu (français)", widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], hint: "Une citation (bouton « ») s'affiche comme un encadré « À retenir »." }
+                  - { name: title_ar, label: "العنوان — Titre (arabe)", widget: string, required: false }
+                  - { name: body_ar, label: "المحتوى — Contenu (arabe)", widget: markdown, required: false, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list] }
+              - name: quiz
+                label: "Quiz final (au moins 2 bonnes réponses sur 3 pour l'attestation)"
+                label_singular: "question"
+                widget: list
+                summary: "{{fields.question_fr}}"
+                collapsed: true
+                fields:
+                  - { name: question_fr, label: "Question (français)", widget: string }
+                  - { name: answers_fr, label: "Réponses (français) — une par ligne", widget: list, field: { name: a, label: "Réponse", widget: string } }
+                  - { name: correct, label: "N° de la bonne réponse (1 = la première)", widget: number, value_type: int, min: 1, max: 6, default: 1 }
+                  - { name: question_ar, label: "السؤال — Question (arabe)", widget: string, required: false }
+                  - { name: answers_ar, label: "الأجوبة — Réponses (arabe), même ordre", widget: list, required: false, field: { name: a, label: "الجواب", widget: string } }
+
+  # ------------------------------------------------------------------ QUIZ
+  - name: quiz
+    label: "❓ Quiz"
+    editor: { preview: false }
+    files:
+      - name: quiz
+        label: "Quiz des visiteurs (un par spécialité)"
+        file: content/quiz.json
+        fields:
+          - { name: per_game, label: "Nombre de questions tirées au hasard à chaque partie", widget: number, value_type: int, min: 3, max: 20, default: 5, hint: "Mettez plus de questions dans chaque quiz que ce nombre pour que les parties changent." }
+          - name: items
+            label: "Quiz (l'ordre ici = l'ordre des boutons sur le site)"
+            label_singular: "quiz"
+            widget: list
+            summary: "{{fields.title_fr}}"
+            collapsed: true
+            fields:
+              - { name: title_fr, label: "Titre du quiz (français)", widget: string }
+              - { name: id, label: "Identifiant", widget: string, pattern: ['^[a-z0-9-]+$', "Lettres minuscules, chiffres et tirets uniquement"] }
+              - { name: sub_fr, label: "Sous-titre (français)", widget: string }
+              - name: reco
+                label: "Formation recommandée à la fin du quiz"
+                widget: select
+                options:
+                  - { label: "Photographie de sport", value: photo-sport }
+                  - { label: "Photojournalisme & reportage", value: photojournalisme }
+                  - { label: "Caméraman / JRI de terrain", value: camera }
+                  - { label: "Captation sportive multicaméra", value: multicam }
+                  - { label: "Montage vidéo : les fondamentaux", value: montage }
+                  - { label: "Montage d'actualité & formats réseaux", value: montage-pro }
+                  - { label: "Fact-checking & OSINT", value: fact }
+                  - { label: "Journalisme de données", value: data }
+                  - { label: "Journalisme mobile (MoJo)", value: mojo }
+                  - { label: "IA générative en rédaction", value: ia }
+                  - { label: "Sécurité numérique & physique", value: secu }
+                  - { label: "Techniques d'enquête", value: enquete }
+                  - { label: "Éthique & déontologie", value: ethique }
+                  - { label: "Podcast & reportage audio", value: podcast }
+                  - { label: "Information sur les réseaux sociaux", value: social }
+              - { name: title_ar, label: "العنوان — Titre (arabe)", widget: string, required: false }
+              - { name: sub_ar, label: "العنوان الفرعي — Sous-titre (arabe)", widget: string, required: false }
+              - name: questions
+                label: "Questions"
+                label_singular: "question"
+                widget: list
+                summary: "{{fields.question_fr}}"
+                collapsed: true
+                fields:
+                  - { name: type, label: "Type de question", widget: select, default: qcm, options: [{ label: "Choix multiple", value: qcm }, { label: "Vrai / Faux", value: vf }] }
+                  - { name: question_fr, label: "Question ou affirmation (français)", widget: string }
+                  - { name: answers_fr, label: "Réponses (français) — inutile pour Vrai / Faux", widget: list, required: false, field: { name: a, label: "Réponse", widget: string } }
+                  - { name: correct, label: "Bonne réponse : son numéro (1 = la première). Pour Vrai / Faux : 1 = Vrai, 2 = Faux", widget: number, value_type: int, min: 1, max: 6, default: 1 }
+                  - { name: explain_fr, label: "Explication affichée après la réponse (français)", widget: text }
+                  - { name: question_ar, label: "السؤال — Question (arabe)", widget: string, required: false }
+                  - { name: answers_ar, label: "الأجوبة — Réponses (arabe), même ordre", widget: list, required: false, field: { name: a, label: "الجواب", widget: string } }
+                  - { name: explain_ar, label: "الشرح — Explication (arabe)", widget: text, required: false }
+
+  # ------------------------------------------------------------------ RÉGLAGES
+  - name: settings
+    label: "⚙️ Réglages du site"
+    editor: { preview: false }
+    files:
+      - name: settings
+        label: "Coordonnées, réseaux sociaux, offre"
+        file: content/settings.json
+        fields:
+          - { name: free_launch, label: "Offre de lancement : afficher « Gratuit » sur toutes les formations", widget: boolean, default: true }
+          - name: contact
+            label: "Coordonnées (section Contact)"
+            widget: object
+            fields:
+              - { name: email, label: "E-mail", widget: string, required: false }
+              - { name: phone, label: "Téléphone (ex. +212 6 00 00 00 00)", widget: string, required: false }
+              - { name: whatsapp, label: "WhatsApp (numéro international, ex. 212600000000)", widget: string, required: false }
+              - { name: address_fr, label: "Adresse (français)", widget: string, required: false }
+              - { name: address_ar, label: "العنوان — Adresse (arabe)", widget: string, required: false }
+              - { name: hours_fr, label: "Horaires (français)", widget: string, required: false }
+              - { name: hours_ar, label: "أوقات العمل — Horaires (arabe)", widget: string, required: false }
+          - name: social
+            label: "Réseaux sociaux (adresse complète ; laisser vide pour masquer l'icône)"
+            widget: object
+            fields:
+              - { name: facebook, label: "Facebook", widget: string, required: false }
+              - { name: instagram, label: "Instagram", widget: string, required: false }
+              - { name: youtube, label: "YouTube", widget: string, required: false }
+              - { name: tiktok, label: "TikTok", widget: string, required: false }
+              - { name: x, label: "X (Twitter)", widget: string, required: false }
+              - { name: linkedin, label: "LinkedIn", widget: string, required: false }

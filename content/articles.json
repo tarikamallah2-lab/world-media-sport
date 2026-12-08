@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "rumeur-transfert-5-questions",
+      "published": true,
+      "date": "2026-11-22",
+      "cat": "verif",
+      "image": "",
+      "author": "La rédaction World Media Sport",
+      "title_fr": "Rumeur de transfert : 5 questions à se poser avant de publier",
+      "summary_fr": "Un compte annonce un transfert record ? Voici la check-list à suivre avant de reprendre l'information.",
+      "body_fr": "Chaque période de mercato apporte son lot d'annonces spectaculaires. Certaines se confirment, beaucoup s'effondrent. Avant de publier, posez-vous ces cinq questions.\n\n## 1. Qui parle ?\n\nUn journaliste identifié, un club, un agent, ou un compte anonyme ? Regardez l'historique du compte : depuis quand existe-t-il, et ses annonces passées se sont-elles vérifiées ?\n\n## 2. Quelle est la source d'origine ?\n\nRemontez toujours au premier message. Une information reprise par dix comptes reste une seule information si tous citent la même source.\n\n## 3. Une source indépendante confirme-t-elle ?\n\nCherchez une confirmation qui ne dépend pas de la première source : communiqué du club, déclaration de l'agent, média sérieux ayant sa propre source.\n\n## 4. Les détails sont-ils cohérents ?\n\nMontant, durée du contrat, calendrier : des chiffres incohérents ou trop ronds sont souvent un signal d'alerte.\n\n## 5. Que dois-je dire à mon public ?\n\nSi vous publiez une information non confirmée, dites-le clairement : « selon… », « information non confirmée par le club ».\n\n> Mieux vaut être deuxième et juste que premier et faux.",
+      "title_ar": "شائعة انتقال لاعب: 5 أسئلة يجب طرحها قبل النشر",
+      "summary_ar": "حساب يعلن عن صفقة انتقال قياسية؟ إليك قائمة التحقق قبل نقل الخبر.",
+      "body_ar": "كل فترة انتقالات تحمل معها إعلانات مثيرة. بعضها يتأكد، وكثير منها ينهار. قبل النشر، اطرح على نفسك هذه الأسئلة الخمسة.\n\n## 1. من يتحدث؟\n\nصحفي معروف، نادٍ، وكيل، أم حساب مجهول؟ راجع سجلّ الحساب: منذ متى يوجد، وهل تأكدت إعلاناته السابقة؟\n\n## 2. ما هو المصدر الأصلي؟\n\nعُد دائمًا إلى أول منشور. معلومة نقلتها عشرة حسابات تبقى معلومة واحدة إذا كانت كلها تستشهد بالمصدر نفسه.\n\n## 3. هل يؤكدها مصدر مستقل؟\n\nابحث عن تأكيد لا يعتمد على المصدر الأول: بلاغ النادي، تصريح الوكيل، وسيلة إعلام جادة لها مصدرها الخاص.\n\n## 4. هل التفاصيل متّسقة؟\n\nالمبلغ، مدة العقد، التوقيت: الأرقام غير المتّسقة أو المستديرة أكثر من اللازم غالبًا ما تكون إشارة تحذير.\n\n## 5. ماذا أقول لجمهوري؟\n\nإذا نشرت معلومة غير مؤكدة، قل ذلك بوضوح: «حسب…»، «معلومة لم يؤكدها النادي».\n\n> أن تكون الثاني ومحقًّا خير من أن تكون الأول ومخطئًا."
+    },
+    {
+      "id": "lancement-world-media-sport",
+      "published": true,
+      "date": "2026-11-15",
+      "cat": "news",
+      "image": "",
+      "author": "La rédaction World Media Sport",
+      "title_fr": "World Media Sport lance ses formations gratuites",
+      "summary_fr": "Formations, vidéos courtes et modules d'e-learning : tout est gratuit pendant la phase de lancement.",
+      "body_fr": "World Media Sport ouvre ses portes avec une offre de lancement : **toutes les formations sont gratuites**.\n\n## Ce que vous trouverez sur le site\n\n- Un **catalogue de formations** : fact-checking, données, journalisme mobile, IA, sécurité, éthique, podcast et réseaux sociaux.\n- Des **vidéos courtes** d'environ une minute pour retenir l'essentiel.\n- Des **modules d'e-learning** avec quiz final et attestation de réussite.\n- Des **quiz** pour tester vos connaissances.\n\n## Comment participer ?\n\nChoisissez une formation dans le catalogue et remplissez le formulaire d'inscription. Les places étant limitées, nous vous conseillons de réserver rapidement.",
+      "title_ar": "World Media Sport تطلق دوراتها المجانية",
+      "summary_ar": "دورات وفيديوهات قصيرة ووحدات للتعلّم الإلكتروني: كل شيء مجاني خلال مرحلة الانطلاق.",
+      "body_ar": "تفتح World Media Sport أبوابها بعرض انطلاق: **جميع الدورات مجانية**.\n\n## ما ستجده على الموقع\n\n- **فهرس دورات**: التحقق من الأخبار، البيانات، صحافة الهاتف المحمول، الذكاء الاصطناعي، السلامة، الأخلاقيات، البودكاست وشبكات التواصل.\n- **فيديوهات قصيرة** لمدة دقيقة تقريبًا لتذكّر الأساسيات.\n- **وحدات للتعلّم الإلكتروني** مع اختبار نهائي وشهادة إتمام.\n- **اختبارات** لقياس معارفك.\n\n## كيف تشارك؟\n\nاختر دورة من الفهرس واملأ استمارة التسجيل. المقاعد محدودة، لذا ننصحك بالحجز سريعًا."
+    }
+  ]
+}
