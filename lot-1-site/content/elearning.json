@@ -1,0 +1,193 @@
+{
+  "items": [
+    {
+      "id": "el-photo",
+      "cat": "photo",
+      "title_fr": "Photo de sport : les bons réglages",
+      "desc_fr": "Vitesse, autofocus, placement : les bases pour réussir vos photos d'action.",
+      "title_ar": "التصوير الرياضي: الإعدادات الصحيحة",
+      "desc_ar": "السرعة، التركيز التلقائي، الموقع: الأساسيات لنجاح صور الحركة.",
+      "lessons": [
+        {
+          "youtube": "", "file": "videos/07-photo-sport.mp4",
+          "title_fr": "Le triangle d'exposition",
+          "body_fr": "Trois réglages déterminent votre image :\n\n- **La vitesse d'obturation** : 1/1000 s ou plus pour figer l'action, plus lente pour un effet de filé.\n- **L'ouverture** : grande ouverture (f/2.8) pour isoler le joueur sur un fond flou et gagner de la lumière.\n- **Les ISO** : montez-les sans peur en salle ou de nuit ; une photo un peu bruitée vaut mieux qu'une photo floue.\n\n> À retenir : en sport, la vitesse passe avant tout. Commencez en mode priorité vitesse (S ou Tv).",
+          "title_ar": "مثلث التعريض",
+          "body_ar": "ثلاثة إعدادات تحدد صورتك:\n\n- **سرعة الغالق**: 1/1000 ثانية أو أكثر لتجميد الحركة، وأبطأ لتأثير التتبّع.\n- **فتحة العدسة**: فتحة واسعة (f/2.8) لعزل اللاعب عن خلفية ضبابية وكسب الضوء.\n- **ISO**: ارفعها دون خوف في القاعة أو ليلًا؛ صورة بها بعض التشويش أفضل من صورة ضبابية.\n\n> للتذكّر: في الرياضة، السرعة قبل كل شيء. ابدأ بوضع أولوية السرعة (S أو Tv)."
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Autofocus et rafale",
+          "body_fr": "L'action ne vous attend pas :\n\n1. Passez en **autofocus continu** (AF-C ou AI Servo) pour suivre le joueur.\n2. Utilisez un **groupe de collimateurs** plutôt qu'un seul point.\n3. Déclenchez en **rafale** courte, juste avant le geste décisif.\n\n> Astuce : faites la mise au point sur le visage ou le torse du joueur, jamais sur le ballon.",
+          "title_ar": "التركيز التلقائي والتصوير المتتابع",
+          "body_ar": "الحركة لا تنتظرك:\n\n1. انتقل إلى **التركيز التلقائي المستمر** (AF-C أو AI Servo) لمتابعة اللاعب.\n2. استخدم **مجموعة نقاط تركيز** بدل نقطة واحدة.\n3. صوّر **بشكل متتابع** قصير، قبيل اللقطة الحاسمة مباشرة.\n\n> نصيحة: ركّز على وجه اللاعب أو صدره، وليس على الكرة أبدًا."
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Se placer et anticiper",
+          "body_fr": "Une bonne photo de sport se prépare avant le coup d'envoi :\n\n- Repérez où se jouent les actions décisives (surface de réparation, ligne d'arrivée, filet).\n- Gardez le soleil ou la lumière principale dans votre dos.\n- Pensez aux **émotions** : la joie après un but, le banc, le public racontent aussi le match.\n\n> Réflexe : envoyez quelques images à la rédaction dès la mi-temps, légendées (qui, quoi, où, quand).",
+          "title_ar": "اختيار الموقع والتوقّع",
+          "body_ar": "الصورة الرياضية الجيدة تُحضَّر قبل صافرة البداية:\n\n- حدّد أين تجري اللحظات الحاسمة (منطقة الجزاء، خط الوصول، الشبكة).\n- اجعل الشمس أو مصدر الضوء الرئيسي خلفك.\n- فكّر في **المشاعر**: فرحة الهدف، دكة البدلاء، الجمهور يروون المباراة أيضًا.\n\n> ردّ الفعل الصحيح: أرسل بعض الصور إلى غرفة الأخبار منذ الاستراحة، مع تعليق (من، ماذا، أين، متى)."
+        }
+      ],
+      "quiz": [
+        {"correct": 2, "question_fr": "Quel mode de prise de vue privilégier pour débuter en sport ?", "answers_fr": ["Mode automatique avec flash", "Priorité vitesse (S ou Tv)", "Mode portrait", "Pose longue"], "question_ar": "ما وضع التصوير المفضّل للمبتدئ في الرياضة؟", "answers_ar": ["الوضع التلقائي مع الفلاش", "أولوية السرعة (S أو Tv)", "وضع البورتريه", "التعريض الطويل"]},
+        {"correct": 1, "question_fr": "Quel autofocus utiliser pour suivre un joueur en mouvement ?", "answers_fr": ["Continu (AF-C / AI Servo)", "Ponctuel (AF-S / One Shot)", "Manuel uniquement", "Aucun"], "question_ar": "أي تركيز تلقائي تستخدم لمتابعة لاعب متحرّك؟", "answers_ar": ["المستمر (AF-C / AI Servo)", "الأحادي (AF-S / One Shot)", "اليدوي فقط", "لا شيء"]},
+        {"correct": 3, "question_fr": "En salle, la photo est sombre et floue. Que faire en priorité ?", "answers_fr": ["Ralentir la vitesse", "Fermer le diaphragme", "Monter les ISO", "Retirer l'objectif"], "question_ar": "في القاعة، الصورة مظلمة وضبابية. ماذا تفعل أولًا؟", "answers_ar": ["إبطاء السرعة", "تضييق فتحة العدسة", "رفع ISO", "نزع العدسة"]}
+      ]
+    },
+    {
+      "id": "el-montage",
+      "cat": "edit",
+      "title_fr": "Montage vidéo : premiers pas",
+      "desc_fr": "Organiser ses rushes, couper au bon moment et soigner le son pour un reportage clair.",
+      "title_ar": "المونتاج: الخطوات الأولى",
+      "desc_ar": "تنظيم المادة المصوّرة، القطع في اللحظة المناسبة والعناية بالصوت لروبورتاج واضح.",
+      "lessons": [
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Organiser son projet",
+          "body_fr": "Un bon montage commence avant la timeline :\n\n- Créez des **dossiers** : interviews, plans d'illustration, son, graphismes.\n- **Visionnez tout** et notez les meilleurs moments (timecode).\n- Écrivez un **plan** simple : début, développement, fin.\n\n> À retenir : 10 minutes de rangement font gagner une heure de montage. DaVinci Resolve (gratuit) suffit pour commencer.",
+          "title_ar": "تنظيم المشروع",
+          "body_ar": "المونتاج الجيد يبدأ قبل خط الزمن:\n\n- أنشئ **مجلدات**: المقابلات، لقطات التوضيح، الصوت، الغرافيك.\n- **شاهد كل شيء** وسجّل أفضل اللحظات (التوقيت).\n- اكتب **مخططًا** بسيطًا: بداية، تطوير، نهاية.\n\n> للتذكّر: 10 دقائق من الترتيب توفّر ساعة من المونتاج. برنامج DaVinci Resolve (مجاني) يكفي للبدء."
+        },
+        {
+          "youtube": "", "file": "videos/09-montage-bases.mp4",
+          "title_fr": "Couper et raccorder",
+          "body_fr": "Le rythme fait la clarté :\n\n1. Coupez **dans le mouvement** : le geste commencé dans un plan se termine dans le suivant.\n2. Évitez les « jump cuts » avec des **plans de coupe** (public, détail, banc).\n3. Respectez l'**axe des 180°** : les équipes doivent garder le même sens à l'écran.\n\n> Astuce : pour les réseaux, les 3 premières secondes décident si l'on regarde la suite.",
+          "title_ar": "القطع والربط",
+          "body_ar": "الإيقاع يصنع الوضوح:\n\n1. اقطع **أثناء الحركة**: الحركة التي تبدأ في لقطة تنتهي في التالية.\n2. تفادَ «القفزات» بـ**لقطات القطع** (الجمهور، تفصيل، دكة البدلاء).\n3. احترم **محور 180 درجة**: يجب أن يحتفظ الفريقان بالاتجاه نفسه على الشاشة.\n\n> نصيحة: على شبكات التواصل، الثواني الثلاث الأولى تحدد ما إذا كان المشاهد سيكمل."
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Le son et l'export",
+          "body_fr": "Le public pardonne une image moyenne, pas un son raté :\n\n- Gardez la **voix** autour de -12 dB et la musique nettement en dessous.\n- Ajoutez des **sous-titres** : beaucoup de vidéos sont regardées sans le son.\n- Exportez en **H.264 / MP4**, 1080p, au format adapté (16:9 TV, 9:16 réseaux).\n\n> Réflexe : réécoutez toujours la vidéo finale au casque avant de la livrer.",
+          "title_ar": "الصوت والتصدير",
+          "body_ar": "الجمهور يتسامح مع صورة متوسطة، لا مع صوت رديء:\n\n- اجعل **الصوت البشري** حول -12 ديسيبل والموسيقى أخفض بوضوح.\n- أضف **ترجمة نصية**: كثير من الفيديوهات تُشاهَد بلا صوت.\n- صدّر بصيغة **H.264 / MP4**، بدقة 1080p، وبالمقاس المناسب (16:9 للتلفزيون، 9:16 للشبكات).\n\n> ردّ الفعل الصحيح: أعد الاستماع دائمًا إلى الفيديو النهائي بالسماعات قبل تسليمه."
+        }
+      ],
+      "quiz": [
+        {"correct": 2, "question_fr": "À quoi sert un plan de coupe ?", "answers_fr": ["À couper le son", "À éviter un saut visible entre deux plans", "À changer de logiciel", "À raccourcir l'export"], "question_ar": "ما فائدة لقطة القطع؟", "answers_ar": ["قطع الصوت", "تفادي قفزة ظاهرة بين لقطتين", "تغيير البرنامج", "تقصير التصدير"]},
+        {"correct": 1, "question_fr": "Pourquoi ajouter des sous-titres à une vidéo pour les réseaux ?", "answers_fr": ["Beaucoup de vidéos sont regardées sans le son", "C'est obligatoire pour exporter", "Pour cacher l'image", "Pour réduire la taille du fichier"], "question_ar": "لماذا نضيف ترجمة نصية لفيديو موجّه لشبكات التواصل؟", "answers_ar": ["كثير من الفيديوهات تُشاهَد بلا صوت", "إجبارية للتصدير", "لإخفاء الصورة", "لتقليص حجم الملف"]},
+        {"correct": 3, "question_fr": "Quel format d'image choisir pour une vidéo verticale ?", "answers_fr": ["16:9", "4:3", "9:16", "21:9"], "question_ar": "أي مقاس صورة تختار لفيديو عمودي؟", "answers_ar": ["16:9", "4:3", "9:16", "21:9"]}
+      ]
+    },
+    {
+      "id": "el-fact",
+      "cat": "verif",
+      "title_fr": "Fact-checking : l'essentiel",
+      "desc_fr": "Les réflexes de base pour ne plus jamais relayer une fausse information sportive.",
+      "title_ar": "التحقق من الأخبار: الأساسيات",
+      "desc_ar": "ردود الفعل الأساسية حتى لا تنقل أبدًا خبرًا رياضيًا زائفًا.",
+      "lessons": [
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Pourquoi vérifier ?",
+          "body_fr": "Dans le sport, les rumeurs vont vite : transferts imaginaires, fausses déclarations, vidéos sorties de leur contexte. Une seule erreur publiée peut ruiner la crédibilité d'un média.\n\n- **La vitesse** n'est pas une excuse : mieux vaut être deuxième et juste que premier et faux.\n- **Le public** partage avant de lire : votre rôle est de freiner la désinformation, pas de l'amplifier.\n- **La méthode** compte plus que les outils : douter, remonter à la source, recouper.\n\n> À retenir : une information non vérifiée n'est pas une information, c'est une rumeur.",
+          "title_ar": "لماذا نتحقق؟",
+          "body_ar": "في الرياضة تنتشر الشائعات بسرعة: صفقات انتقال وهمية، تصريحات مزيّفة، فيديوهات مُخرجة من سياقها. خطأ واحد منشور قد يهدم مصداقية وسيلة إعلامية.\n\n- **السرعة** ليست عذرًا: أن تكون الثاني ومحقًّا خير من أن تكون الأول ومخطئًا.\n- **الجمهور** يشارك قبل أن يقرأ: دورك هو كبح التضليل لا تضخيمه.\n- **المنهج** أهم من الأدوات: الشك، العودة إلى المصدر، المقاطعة.\n\n> للتذكّر: المعلومة غير المؤكَّدة ليست معلومة، بل شائعة."
+        },
+        {
+          "youtube": "", "file": "videos/01-verifier-image.mp4",
+          "title_fr": "Vérifier une image",
+          "body_fr": "Regardez la vidéo, puis appliquez la méthode en trois étapes :\n\n1. Recherche d'image inversée sur plusieurs moteurs.\n2. Analyse du contexte : lieu, date, détails visibles.\n3. Identification et contact de la source d'origine.",
+          "title_ar": "التحقق من صورة",
+          "body_ar": "شاهد الفيديو، ثم طبّق المنهج في ثلاث خطوات:\n\n1. البحث العكسي عن الصورة في عدة محركات.\n2. تحليل السياق: المكان، التاريخ، التفاصيل الظاهرة.\n3. تحديد المصدر الأصلي والتواصل معه."
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Repérer une fausse info sportive",
+          "body_fr": "Certains signaux doivent vous alerter :\n\n- Un compte « insider » sans historique fiable, ou créé récemment.\n- Un ton très émotionnel, des majuscules, une urgence artificielle.\n- Aucune autre source sérieuse ne reprend l'information.\n- Une capture d'écran au lieu d'un lien vers la publication originale.\n\n> Réflexe : avant de relayer, cherchez la confirmation officielle (club, fédération, joueur, agent).",
+          "title_ar": "كشف خبر رياضي زائف",
+          "body_ar": "بعض الإشارات يجب أن تنبّهك:\n\n- حساب «مُطّلع» بلا سجلّ موثوق، أو حديث الإنشاء.\n- نبرة عاطفية جدًا، أحرف كبيرة، استعجال مصطنع.\n- لا يوجد مصدر جادّ آخر ينقل الخبر.\n- لقطة شاشة بدل رابط إلى المنشور الأصلي.\n\n> ردّ الفعل الصحيح: قبل إعادة النشر، ابحث عن التأكيد الرسمي (النادي، الاتحاد، اللاعب، الوكيل)."
+        }
+      ],
+      "quiz": [
+        {"correct": 2, "question_fr": "Quelle est la priorité face à une info virale ?", "answers_fr": ["La publier en premier", "Remonter à la source et recouper", "Compter les partages"],
+         "question_ar": "ما الأولوية أمام خبر منتشر بسرعة؟", "answers_ar": ["نشره أولًا", "العودة إلى المصدر والمقاطعة", "عدّ المشاركات"]},
+        {"correct": 1, "question_fr": "Pourquoi utiliser plusieurs moteurs de recherche inversée ?", "answers_fr": ["Leurs résultats diffèrent", "C'est une obligation légale", "Pour améliorer l'image"],
+         "question_ar": "لماذا نستخدم عدة محركات للبحث العكسي؟", "answers_ar": ["لأن نتائجها تختلف", "لأن القانون يفرض ذلك", "لتحسين الصورة"]},
+        {"correct": 2, "question_fr": "Lequel est un signal d'alerte ?", "answers_fr": ["Un lien vers la source officielle", "Une capture d'écran sans lien d'origine", "Une confirmation du club"],
+         "question_ar": "أيّ مما يلي إشارة تحذير؟", "answers_ar": ["رابط إلى المصدر الرسمي", "لقطة شاشة دون رابط أصلي", "تأكيد من النادي"]}
+      ]
+    },
+    {
+      "id": "el-mojo",
+      "cat": "video",
+      "title_fr": "Journalisme mobile : premiers pas",
+      "desc_fr": "Filmer, monter et publier un reportage avec votre seul smartphone.",
+      "title_ar": "صحافة الهاتف المحمول: الخطوات الأولى",
+      "desc_ar": "تصوير ومونتاج ونشر روبورتاج بهاتفك الذكي فقط.",
+      "lessons": [
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Le matériel minimum",
+          "body_fr": "Pas besoin d'une caméra professionnelle pour commencer. Un kit léger suffit :\n\n- **Un smartphone** récent avec assez de stockage libre.\n- **Un micro** : cravate filaire ou sans fil, c'est l'investissement le plus rentable.\n- **Un trépied** ou une poignée de stabilisation.\n- **Une batterie externe** et un casque pour contrôler le son.\n\n> Astuce : nettoyez l'objectif avant chaque tournage, une trace de doigt suffit à gâcher l'image.",
+          "title_ar": "المعدات الأساسية",
+          "body_ar": "لا حاجة إلى كاميرا احترافية للبدء. تكفي عدّة خفيفة:\n\n- **هاتف ذكي** حديث بمساحة تخزين كافية.\n- **ميكروفون** سلكي أو لاسلكي يُثبَّت على الملابس، وهو الاستثمار الأكثر مردودية.\n- **حامل ثلاثي** أو مقبض تثبيت.\n- **بطارية خارجية** وسماعة لمراقبة الصوت.\n\n> نصيحة: نظّف العدسة قبل كل تصوير، فأثر إصبع واحد يكفي لإفساد الصورة."
+        },
+        {
+          "youtube": "", "file": "videos/02-interview-smartphone.mp4",
+          "title_fr": "Filmer une interview",
+          "body_fr": "Regardez la vidéo, puis gardez en tête les quatre réflexes : cadrage, son, lumière, stabilité.\n\n- Faites un essai de 10 secondes et réécoutez-le avant l'interview.\n- Filmez aussi des plans de coupe : mains, environnement, public.",
+          "title_ar": "تصوير مقابلة",
+          "body_ar": "شاهد الفيديو، ثم تذكّر ردود الفعل الأربعة: التأطير، الصوت، الإضاءة، الثبات.\n\n- قم بتجربة لعشر ثوانٍ واستمع إليها قبل المقابلة.\n- صوّر أيضًا لقطات تكميلية: اليدين، المحيط، الجمهور."
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Monter et publier",
+          "body_fr": "Le montage se fait directement sur le téléphone, avec une application de montage mobile.\n\n1. Gardez l'essentiel : une vidéo courte est plus regardée.\n2. Ajoutez des sous-titres : beaucoup de vidéos sont regardées sans le son.\n3. Adaptez le format : vertical pour les stories, horizontal pour le site et YouTube.\n4. Vérifiez noms, chiffres et orthographe avant de publier.",
+          "title_ar": "المونتاج والنشر",
+          "body_ar": "يتم المونتاج مباشرة على الهاتف، بتطبيق مونتاج للهواتف.\n\n1. احتفظ بالأساسي: الفيديو القصير يُشاهَد أكثر.\n2. أضف ترجمة نصية: كثير من الفيديوهات تُشاهد دون صوت.\n3. كيّف الصيغة: عمودية للقصص، أفقية للموقع ويوتيوب.\n4. تحقّق من الأسماء والأرقام والإملاء قبل النشر."
+        }
+      ],
+      "quiz": [
+        {"correct": 1, "question_fr": "Quel équipement améliore le plus la qualité d'une interview ?", "answers_fr": ["Un micro externe", "Un filtre de couleur", "Une coque de téléphone"],
+         "question_ar": "أي معدّات تحسّن جودة المقابلة أكثر؟", "answers_ar": ["ميكروفون خارجي", "مرشّح ألوان", "غلاف للهاتف"]},
+        {"correct": 1, "question_fr": "Pourquoi ajouter des sous-titres ?", "answers_fr": ["Beaucoup de vidéos sont regardées sans le son", "Pour allonger la vidéo", "C'est inutile"],
+         "question_ar": "لماذا نضيف ترجمة نصية؟", "answers_ar": ["لأن كثيرًا من الفيديوهات تُشاهد دون صوت", "لإطالة الفيديو", "لا فائدة منها"]},
+        {"correct": 2, "question_fr": "Où doit se trouver la lumière principale ?", "answers_fr": ["Dans le dos de la personne", "Face au visage", "Peu importe"],
+         "question_ar": "أين يجب أن يكون مصدر الضوء الرئيسي؟", "answers_ar": ["خلف الشخص", "أمام الوجه", "لا يهم"]}
+      ]
+    },
+    {
+      "id": "el-secu",
+      "cat": "secu",
+      "title_fr": "Sécurité & protection des sources",
+      "desc_fr": "Protéger vos sources, vos comptes et vous-même au quotidien.",
+      "title_ar": "السلامة وحماية المصادر",
+      "desc_ar": "حماية مصادرك وحساباتك ونفسك في عملك اليومي.",
+      "lessons": [
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Les risques du métier",
+          "body_fr": "Les journalistes sportifs aussi sont exposés : harcèlement en ligne après un article critique, piratage de comptes, pression de supporters ou de clubs, tensions dans les stades.\n\n- Identifiez les risques **avant** chaque reportage sensible.\n- Prévenez votre rédaction de vos déplacements.\n- Gardez une trace (captures, dates) de tout message menaçant.",
+          "title_ar": "مخاطر المهنة",
+          "body_ar": "الصحفيون الرياضيون أيضًا معرّضون للمخاطر: تحرّش إلكتروني بعد مقال نقدي، قرصنة الحسابات، ضغط من المشجعين أو الأندية، توتر في الملاعب.\n\n- حدّد المخاطر **قبل** كل روبورتاج حساس.\n- أبلغ مؤسستك بتنقلاتك.\n- احتفظ بأثر (لقطات شاشة، تواريخ) لكل رسالة تهديد."
+        },
+        {
+          "youtube": "", "file": "videos/04-proteger-sources.mp4",
+          "title_fr": "Protéger ses sources",
+          "body_fr": "Regardez la vidéo, puis faites le point sur vos propres pratiques :\n\n- Vos échanges sensibles passent-ils par une messagerie chiffrée ?\n- Vos messages éphémères sont-ils activés ?\n- Savez-vous quelles métadonnées contiennent vos fichiers ?",
+          "title_ar": "حماية المصادر",
+          "body_ar": "شاهد الفيديو، ثم راجع ممارساتك الخاصة:\n\n- هل تمرّ مراسلاتك الحساسة عبر تطبيق مراسلة مشفّر؟\n- هل فعّلت الرسائل المؤقتة؟\n- هل تعرف ما البيانات الوصفية التي تحتويها ملفاتك؟"
+        },
+        {
+          "youtube": "", "file": "",
+          "title_fr": "Hygiène numérique",
+          "body_fr": "1. Activez la double authentification sur vos e-mails et réseaux sociaux.\n2. Utilisez un gestionnaire de mots de passe.\n3. Installez les mises à jour de vos appareils sans attendre.\n4. Méfiez-vous des liens et pièces jointes inattendus, même d'un contact connu.\n5. Sauvegardez régulièrement votre travail.\n\n> Cinq minutes aujourd'hui peuvent vous éviter de perdre votre compte demain.",
+          "title_ar": "النظافة الرقمية",
+          "body_ar": "1. فعّل المصادقة الثنائية على بريدك وحساباتك في شبكات التواصل.\n2. استخدم مدير كلمات المرور.\n3. ثبّت تحديثات أجهزتك دون تأخير.\n4. احذر الروابط والمرفقات غير المتوقعة، حتى من جهة اتصال معروفة.\n5. احفظ نسخًا احتياطية من عملك بانتظام.\n\n> خمس دقائق اليوم قد تجنّبك فقدان حسابك غدًا."
+        }
+      ],
+      "quiz": [
+        {"correct": 2, "question_fr": "Que faire d'un message menaçant ?", "answers_fr": ["L'effacer immédiatement", "En garder une trace et prévenir sa rédaction", "Y répondre publiquement"],
+         "question_ar": "ماذا تفعل برسالة تهديد؟", "answers_ar": ["أحذفها فورًا", "أحتفظ بأثر منها وأبلغ مؤسستي", "أردّ عليها علنًا"]},
+        {"correct": 1, "question_fr": "La double authentification sert à…", "answers_fr": ["Protéger un compte même si le mot de passe a fuité", "Accélérer la connexion", "Partager son compte"],
+         "question_ar": "تفيد المصادقة الثنائية في...", "answers_ar": ["حماية الحساب حتى لو تسرّبت كلمة المرور", "تسريع تسجيل الدخول", "مشاركة الحساب"]},
+        {"correct": 2, "question_fr": "Les métadonnées d'un échange peuvent révéler…", "answers_fr": ["Rien du tout", "Qui parle à qui, quand et où", "Uniquement le contenu des messages"],
+         "question_ar": "يمكن للبيانات الوصفية لمراسلة أن تكشف...", "answers_ar": ["لا شيء", "من يتحدث مع من، ومتى وأين", "محتوى الرسائل فقط"]}
+      ]
+    }
+  ]
+}

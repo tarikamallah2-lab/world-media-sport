@@ -1,0 +1,1394 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World Media Sport — Formations journalistes, photographes, caméramans et monteurs</title>
+<meta name="description" content="Formations pour journalistes, photographes, caméramans et monteurs vidéo : photo de sport, prise de vue, montage, fact-checking, journalisme mobile. دورات للصحفيين والمصورين والمونتيرين.">
+<link rel="canonical" href="https://acasport.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="World Media Sport">
+<meta property="og:url" content="https://acasport.xyz/">
+<meta property="og:title" content="World Media Sport — Formations journalistes, photographes, caméramans et monteurs">
+<meta property="og:description" content="Formations gratuites : photo de sport, prise de vue, montage vidéo, vérification, journalisme mobile. Vidéos, quiz et e-learning en français et en arabe.">
+<meta property="og:image" content="https://acasport.xyz/videos/01-verifier-image.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_MA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f4ee; --paper-2:#efe9de; --ink:#16130f; --ink-2:#4a443b; --muted:#7a7266;
+    --line:#d9d1c3; --accent:#c8321e; --accent-ink:#fff; --card:#fffdf9; --green:#2e8b57;
+    --radius:14px; --max:1160px;
+    --serif:Fraunces,Georgia,serif; --sans:Inter,system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#14120f; --paper-2:#1c1915; --ink:#f3eee6; --ink-2:#c9c1b4; --muted:#968d80;
+      --line:#2f2a24; --accent:#ff5a3d; --accent-ink:#14120f; --card:#1a1713;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#14120f; --paper-2:#1c1915; --ink:#f3eee6; --ink-2:#c9c1b4; --muted:#968d80;
+    --line:#2f2a24; --accent:#ff5a3d; --accent-ink:#14120f; --card:#1a1713;
+  }
+  /* Arabe : police adaptée, pas d'espacement entre lettres (casse les liaisons), pas d'italique */
+  :root[lang="ar"]{ --serif:Cairo,Tahoma,sans-serif; --sans:Cairo,Tahoma,sans-serif; }
+  [lang="ar"] *{letter-spacing:0 !important}
+  [lang="ar"] em{font-style:normal}
+  [lang="ar"] body{line-height:1.8}
+  [lang="ar"] h1,[lang="ar"] h2,[lang="ar"] h3{line-height:1.35}
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:hidden}
+  h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0 0 .5em}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+  .btn{display:inline-flex;align-items:center;gap:.5em;padding:.8em 1.3em;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px var(--sans);text-decoration:none;cursor:pointer;transition:.2s}
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn.primary:hover{filter:brightness(1.08);background:var(--accent);color:var(--accent-ink)}
+  .kicker{font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  [lang="ar"] .kicker{font-size:14px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{font:800 22px Fraunces,serif;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+  .logo span{color:var(--accent)}
+  .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+  .nav ul a{text-decoration:none;font-weight:500;color:var(--ink-2)}
+  .nav ul a:hover{color:var(--ink)}
+  .nav-right{display:flex;gap:10px;align-items:center}
+  .icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:17px}
+  .lang-btn{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:700 15px Cairo,Inter,sans-serif}
+  .lang-btn:hover{border-color:var(--ink)}
+  .burger{display:none}
+  .nav ul{gap:22px}
+  .nav ul .m-only{display:none}
+  @media (max-width:1100px){
+    .nav ul .m-only{display:list-item}
+    .nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line)}
+    .nav ul.open{display:flex}
+    .nav ul a{display:block;padding:14px 16px;border-top:1px solid var(--line)}
+    .burger{display:inline-block}
+    .nav-right .btn{display:none}
+  }
+
+  /* Hero */
+  .hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.02em}
+  [lang="ar"] .hero h1{font-size:clamp(34px,5vw,58px)}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero p.lead{font-size:19px;color:var(--ink-2);max-width:560px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .launch{display:inline-flex;align-items:center;gap:.5em;margin-bottom:18px;padding:.45em .9em;border-radius:999px;background:color-mix(in srgb,var(--green) 15%,var(--paper));border:1px solid var(--green);font:600 14px var(--sans)}
+  .front{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 20px 50px -30px rgba(0,0,0,.35);transform:rotate(1.2deg)}
+  [dir="rtl"] .front{transform:rotate(-1.2deg)}
+  .front .mast{display:flex;justify-content:space-between;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:14px;font:700 13px var(--sans);letter-spacing:.1em;text-transform:uppercase}
+  .front h3{font-size:26px}
+  .front .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+  .front .cols b{font-family:var(--serif)}
+  .front .bar{height:8px;border-radius:4px;background:var(--paper-2);margin:6px 0}
+  .front .bar.s{width:70%}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+  .stat b{display:block;font:800 36px var(--serif)}
+  .stat span{color:var(--muted);font-size:14px}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.front,[dir="rtl"] .front{transform:none}.stats{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:80px 0}
+  /* fond alterné automatiquement : une section sur deux */
+  .alt, main > section:nth-of-type(odd){background:var(--paper-2);border-block:1px solid var(--line)}
+  .offline-note{background:#fff4d6;color:#5a4300;border-bottom:1px solid #e8d49a;padding:12px 16px;text-align:center;font-size:14px}
+  /* Articles */
+  .agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .acard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:.2s}
+  .acard:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(0,0,0,.4)}
+  .acard .aimg{aspect-ratio:16/9;background:linear-gradient(135deg,var(--paper-2),color-mix(in srgb,var(--accent) 25%,var(--paper-2)));background-size:cover;background-position:center;display:grid;place-items:center;font:800 22px var(--serif);color:var(--accent)}
+  .acard .abody{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .acard h3{font-size:21px;margin:0}
+  .acard p{margin:0;color:var(--ink-2);font-size:15px;flex:1}
+  .acard .ameta{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
+  .acard .more{font:600 14px var(--sans);color:var(--accent)}
+  .all-link{margin-top:24px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+  .sec-head h2{font-size:clamp(30px,4vw,44px);margin:6px 0 0}
+  .sec-head p{color:var(--ink-2);max-width:460px;margin:0}
+
+  /* Filters + courses */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+  .chip{padding:.5em 1em;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);font:500 14px var(--sans);cursor:pointer}
+  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .search{flex:1;min-width:200px;max-width:320px;margin-inline-start:auto;padding:.55em 1em;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:14px var(--sans)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .course{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;transition:.2s}
+  .course:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(0,0,0,.4)}
+  .course .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .tag{font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:.35em .7em;border-radius:6px;background:var(--paper-2);color:var(--ink-2)}
+  [lang="ar"] .tag{font-size:13px}
+  .level{font-size:13px;color:var(--muted)}
+  .course h3{font-size:22px}
+  .course p{color:var(--ink-2);font-size:15px;flex:1}
+  .meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:10px}
+  .course .more{margin-top:16px;align-self:flex-start;background:none;border:0;padding:0;font:600 14px var(--sans);color:var(--accent);cursor:pointer}
+  .empty{color:var(--muted);display:none}
+  .free{display:inline-block;padding:.1em .55em;border-radius:6px;background:var(--green);color:#fff;font-weight:700}
+
+  /* Vidéos */
+  .top-videos{padding:40px 0;border-top:0}
+  .vfeat{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center}
+  .vfeat-thumb{display:block;width:100%}
+  .vfeat-thumb .play{width:84px;height:84px;font-size:32px}
+  .vfeat-body h2{font-size:clamp(28px,3.4vw,42px);margin:10px 0 12px}
+  .vfeat-body p{color:var(--ink-2);font-size:17px;margin:0 0 24px}
+  .vfeat-body .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  @media (max-width:900px){.vfeat{grid-template-columns:1fr;gap:20px}}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+  .vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:pointer;text-align:start;padding:0;color:var(--ink);font:inherit;transition:.2s}
+  .vcard:hover{transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(0,0,0,.4)}
+  .thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--ink) 0%,color-mix(in srgb,var(--accent) 70%,var(--ink)) 100%);background-size:cover;background-position:center;display:grid;place-items:center}
+  .play{width:58px;height:58px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:.2s}
+  [dir="rtl"] .play{transform:scaleX(-1)}
+  .vcard:hover .play{transform:scale(1.08)}
+  [dir="rtl"] .vcard:hover .play{transform:scaleX(-1) scale(1.08)}
+  .soon{position:absolute;top:10px;inset-inline-start:10px;padding:.25em .6em;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;font:600 12px var(--sans)}
+  .vbody{padding:16px 18px 20px}
+  .vbody h3{font-size:18px;margin:8px 0 4px}
+  .vbody p{margin:0;color:var(--ink-2);font-size:14px}
+  .player{aspect-ratio:16/9;width:100%;border:0;border-radius:10px;background:#000;display:block}
+  dialog.wide{max-width:900px}
+  .placeholder{aspect-ratio:16/9;border-radius:10px;background:var(--paper-2);display:grid;place-items:center;text-align:center;padding:24px;color:var(--ink-2)}
+
+  /* E-learning */
+  .elgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .elcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+  .elcard h3{font-size:22px;margin:12px 0 6px}
+  .elcard p{color:var(--ink-2);font-size:15px;flex:1;margin:0 0 12px}
+  .el-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  .pbar{height:8px;background:var(--paper-2);border-radius:4px;overflow:hidden;margin:14px 0 6px}
+  .pbar i{display:block;height:100%;background:var(--green);transition:width .3s}
+  .elcard .btn{margin-top:14px;align-self:flex-start}
+  .el-done{color:var(--green);font-weight:700}
+  dialog#learn{max-width:1100px;width:calc(100% - 32px);height:calc(100vh - 48px);max-height:820px}
+  .learn{display:grid;grid-template-columns:280px 1fr;height:100%}
+  .learn aside{background:var(--paper-2);border-inline-end:1px solid var(--line);padding:24px 16px;overflow:auto}
+  .learn aside h3{font-size:18px;margin:6px 0 16px}
+  .steps-nav{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+  .steps-nav button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;border:0;background:transparent;color:var(--ink-2);font:500 14px var(--sans);cursor:pointer}
+  .steps-nav button.cur{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+  .steps-nav .ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex:none;background:var(--card);border:1px solid var(--line)}
+  .steps-nav .ok .ic{background:var(--green);color:#fff;border-color:var(--green)}
+  .learn main{padding:28px 32px;overflow:auto;position:relative}
+  .learn .x{position:absolute;top:16px;inset-inline-end:16px}
+  .lesson h2{font-size:clamp(24px,3vw,34px);margin-inline-end:50px}
+  .lesson p,.lesson li{color:var(--ink-2);font-size:16.5px}
+  .lesson li{margin:6px 0}
+  .lesson .tip{background:color-mix(in srgb,var(--green) 12%,var(--paper));border-inline-start:3px solid var(--green);padding:12px 16px;border-radius:8px;color:var(--ink)}
+  .lesson video{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;margin:8px 0 16px;display:block}
+  .lnav{display:flex;justify-content:space-between;gap:10px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .lq{margin:16px 0;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+  .lq > p{font-weight:600;color:var(--ink);margin:0 0 10px}
+  .lq label{display:flex;gap:10px;align-items:center;font:15px var(--sans);color:var(--ink);padding:8px 10px;border-radius:8px;cursor:pointer}
+  .lq label:hover{background:var(--paper-2)}
+  .lq input{width:auto;margin:0}
+  .lq.good{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
+  .lq.bad{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .el-result{padding:14px 16px;border-radius:10px;background:var(--paper-2);font-weight:600}
+  .cert-prev{border:6px double var(--ink);padding:36px 24px;text-align:center;background:var(--card);border-radius:6px;margin:16px 0}
+  .cert-prev h3{font-size:30px;margin:8px 0}
+  .cert-prev .who{font:800 34px var(--serif);color:var(--accent);margin:8px 0}
+  .cert-form{display:flex;gap:10px;flex-wrap:wrap}
+  .cert-form input{flex:1;min-width:200px}
+  @media (max-width:900px){
+    .learn{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+    .learn aside{border-inline-end:0;border-bottom:1px solid var(--line);padding:14px}
+    .learn aside h3{margin:0 0 10px;padding-inline-end:48px}
+    .steps-nav{display:flex;overflow-x:auto}
+    .steps-nav button{white-space:nowrap}
+    .learn main{padding:20px 16px}
+    .learn .x{top:10px}
+  }
+
+  /* Quiz */
+  .quiz-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-bottom:24px}
+  .quiz-pick{text-align:start;padding:20px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:inherit;transition:.2s}
+  .quiz-pick:hover{border-color:var(--ink)}
+  .quiz-pick.active{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+  .quiz-pick b{display:block;font:700 20px var(--serif);margin-bottom:4px}
+  .quiz-pick span{color:var(--muted);font-size:14px}
+  .quiz-pick .q-bank{display:block;margin-top:10px;font:600 12px var(--sans);color:var(--accent)}
+  .tf-tag{display:inline-block;vertical-align:middle;font:700 12px var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:20px;padding:2px 10px;margin-inline-end:6px}
+  .answers.tf{grid-template-columns:1fr 1fr}
+  .answers.tf .answer{text-align:center;font-weight:700}
+  .quiz-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;max-width:820px}
+  .progress{height:6px;background:var(--paper-2);border-radius:3px;overflow:hidden;margin:10px 0 22px}
+  .progress i{display:block;height:100%;background:var(--accent);transition:width .3s}
+  .q-count{font:600 13px var(--sans);color:var(--muted)}
+  .q-text{font:700 24px var(--serif);margin:0 0 18px;line-height:1.35}
+  .answers{display:grid;gap:10px}
+  .answer{text-align:start;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:15px var(--sans);cursor:pointer}
+  .answer:hover:not(:disabled){border-color:var(--ink)}
+  .answer:disabled{cursor:default}
+  .answer.good{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--paper))}
+  .answer.bad{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--paper))}
+  .explain{margin-top:16px;padding:14px 16px;border-inline-start:3px solid var(--accent);background:var(--paper-2);color:var(--ink-2);border-start-end-radius:10px;border-end-end-radius:10px}
+  .q-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
+  .score{font:800 64px var(--serif);color:var(--accent);line-height:1}
+  @media (max-width:900px){.quiz-tabs{grid-template-columns:1fr 1fr;gap:10px}.quiz-pick{padding:14px}.quiz-pick b{font-size:17px}.quiz-pick span{display:none}.q-text{font-size:20px}}
+
+  /* Formats */
+  .formats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .format{padding:28px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
+  .format .n{font:800 48px Fraunces,serif;color:var(--accent);line-height:1}
+  .format h3{font-size:22px;margin-top:12px}
+  .format p{color:var(--ink-2);margin:0}
+  @media (max-width:900px){.formats{grid-template-columns:1fr}}
+
+  /* Method */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+  .step{padding:24px 0 0;padding-inline-end:20px}
+  .step small{font:600 12px var(--sans);letter-spacing:.12em;color:var(--muted)}
+  .step h3{font-size:20px;margin:8px 0}
+  .step p{color:var(--ink-2);font-size:15px;margin:0}
+  @media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:16px}}
+
+  /* FAQ */
+  .faq{max-width:820px}
+  details{border-bottom:1px solid var(--line);padding:18px 0}
+  summary{cursor:pointer;font:600 18px var(--sans);list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:24px;color:var(--accent);line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--ink-2);margin:12px 0 0}
+
+  /* Form */
+  .signup{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+  .signup h2{font-size:clamp(30px,4vw,44px)}
+  .signup .intro{color:var(--ink-2)}
+  form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;gap:16px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{font:600 13px var(--sans);display:grid;gap:6px;color:var(--ink-2)}
+  input,select,textarea{font:15px var(--sans);padding:.75em .9em;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);width:100%}
+  input[type="email"]{direction:ltr;text-align:start}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .ok{display:none;padding:14px;border-radius:10px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--ink)}
+  @media (max-width:900px){.signup{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+
+  /* Modal */
+  dialog{border:0;border-radius:var(--radius);padding:0;max-width:600px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+  dialog::backdrop{background:rgba(0,0,0,.5)}
+  .modal{padding:28px}
+  .modal ul{padding-inline-start:20px;padding-inline-end:0;color:var(--ink-2)}
+  .modal .close{float:right}
+  [dir="rtl"] .modal .close{float:left}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+  .ccard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);transition:.2s}
+  a.ccard:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .ccard .ci{font-size:26px}
+  .ccard small{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  [lang="ar"] .ccard small{font-size:14px}
+  .ccard b{font-size:16px;word-break:break-word}
+  .ccard .ltr{direction:ltr;unicode-bidi:isolate;text-align:start}
+  .todo{display:inline-block;padding:.1em .5em;border-radius:6px;border:1.5px dashed var(--accent);color:var(--accent);font-weight:600;font-size:14px}
+  .consent{display:flex;gap:10px;align-items:flex-start;font:400 14px var(--sans);color:var(--ink-2)}
+  .consent input{width:auto;margin-top:3px;flex:none}
+  .consent a{color:var(--accent)}
+  footer a{color:inherit}
+  footer a:hover{color:var(--accent)}
+
+  footer{border-top:1px solid var(--line);padding:48px 0 32px;color:var(--muted);font-size:14px;background:var(--paper-2)}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .follow{align-items:flex-end;padding-bottom:28px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+  .follow .logo{color:var(--ink)}
+  .follow p{margin:8px 0 0;max-width:420px;color:var(--ink-2)}
+  .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .soc{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink);transition:.2s;text-decoration:none;cursor:pointer}
+  .soc:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-2px)}
+  .soc svg{width:20px;height:20px}
+  .share{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+  .share b{font:600 14px var(--sans);color:var(--ink-2);margin-inline-end:4px}
+  .share .soc{width:40px;height:40px}
+  .copied{font-size:13px;color:var(--green);font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">World Media <span>Sport</span></a>
+    <ul id="menu">
+      <li><a href="#formations" data-i18n="nav_courses"></a></li>
+      <li><a href="#elearning" data-i18n="nav_elearn"></a></li>
+      <li><a href="#articles" data-i18n="ar_kicker"></a></li>
+      <li><a href="#galerie" data-i18n="nav_videos"></a></li>
+      <li><a href="#quiz" data-i18n="nav_quiz"></a></li>
+      <li class="m-only"><a href="#faq" data-i18n="nav_faq"></a></li>
+      <li><a href="#contact" data-i18n="ct_kicker"></a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn" id="lang-btn" aria-label="Langue / اللغة"></button>
+      <button class="icon-btn" id="theme" aria-label="Thème">◐</button>
+      <a href="#inscription" class="btn primary" data-i18n="cta_signup"></a>
+      <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="offline-note" id="offline-note" hidden data-i18n="offline"></div>
+<main>
+  <section id="videos" class="top-videos">
+    <div class="wrap" id="vfeatured"></div>
+  </section>
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="launch" id="launch" data-i18n="launch"></div>
+          <div class="kicker" data-i18n="hero_kicker"></div>
+          <h1 data-i18n="hero_title"></h1>
+          <p class="lead" data-i18n="hero_lead"></p>
+          <div class="ctas">
+            <a href="#formations" class="btn primary" data-i18n="hero_cta1"></a>
+            <a href="#inscription" class="btn" data-i18n="hero_cta2"></a>
+          </div>
+        </div>
+        <div class="front" aria-hidden="true">
+          <div class="mast"><span data-i18n="front_edition"></span><span id="today"></span></div>
+          <h3 data-i18n="front_title"></h3>
+          <div class="bar"></div><div class="bar"></div><div class="bar s"></div>
+          <div class="cols">
+            <div><b data-i18n="front_data"></b><div class="bar"></div><div class="bar s"></div></div>
+            <div><b data-i18n="front_field"></b><div class="bar"></div><div class="bar s"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="stat-courses">15</b><span data-i18n="stat1"></span></div>
+        <div class="stat"><b>3</b><span data-i18n="stat2"></span></div>
+        <div class="stat"><b>70 %</b><span data-i18n="stat3"></span></div>
+        <div class="stat"><b>1</b><span data-i18n="stat4"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="formations">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="cat_kicker"></div><h2 data-i18n="cat_title"></h2></div>
+        <p data-i18n="cat_intro"></p>
+      </div>
+      <div class="filters" id="filters">
+        <input class="search" id="search" type="search" data-i18n-ph="search_ph">
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" data-i18n="empty"></p>
+    </div>
+  </section>
+
+  <section id="elearning">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="el_kicker"></div><h2 data-i18n="el_title"></h2></div>
+        <p data-i18n="el_intro"></p>
+      </div>
+      <div class="elgrid" id="elgrid"></div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="ar_kicker"></div><h2 data-i18n="ar_title"></h2></div>
+        <p data-i18n="ar_intro"></p>
+      </div>
+      <div class="agrid" id="agrid"></div>
+      <div class="all-link" id="all-articles"></div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="vid_kicker"></div><h2 data-i18n="vid_title"></h2></div>
+        <p data-i18n="vid_intro"></p>
+      </div>
+      <div class="vgrid" id="vgrid"></div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="quiz_kicker"></div><h2 data-i18n="quiz_title"></h2></div>
+        <p data-i18n="quiz_intro"></p>
+      </div>
+      <div class="quiz-tabs" id="quiz-tabs"></div>
+      <div class="quiz-box" id="quiz-box"></div>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker" data-i18n="fmt_kicker"></div><h2 data-i18n="fmt_title"></h2></div></div>
+      <div class="formats">
+        <div class="format"><div class="n">01</div><h3 data-i18n="fmt1_t"></h3><p data-i18n="fmt1_d"></p></div>
+        <div class="format"><div class="n">02</div><h3 data-i18n="fmt2_t"></h3><p data-i18n="fmt2_d"></p></div>
+        <div class="format"><div class="n">03</div><h3 data-i18n="fmt3_t"></h3><p data-i18n="fmt3_d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methode">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker" data-i18n="met_kicker"></div><h2 data-i18n="met_title"></h2></div></div>
+      <div class="steps">
+        <div class="step"><small data-i18n="step1_n"></small><h3 data-i18n="step1_t"></h3><p data-i18n="step1_d"></p></div>
+        <div class="step"><small data-i18n="step2_n"></small><h3 data-i18n="step2_t"></h3><p data-i18n="step2_d"></p></div>
+        <div class="step"><small data-i18n="step3_n"></small><h3 data-i18n="step3_t"></h3><p data-i18n="step3_d"></p></div>
+        <div class="step"><small data-i18n="step4_n"></small><h3 data-i18n="step4_t"></h3><p data-i18n="step4_d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker" data-i18n="faq_kicker"></div><h2 data-i18n="faq_title"></h2></div></div>
+      <div class="faq">
+        <details><summary data-i18n="faq1_q"></summary><p data-i18n="faq1_a"></p></details>
+        <details><summary data-i18n="faq2_q"></summary><p data-i18n="faq2_a"></p></details>
+        <details><summary data-i18n="faq3_q"></summary><p data-i18n="faq3_a"></p></details>
+        <details><summary data-i18n="faq4_q"></summary><p data-i18n="faq4_a"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscription">
+    <div class="wrap signup">
+      <div>
+        <div class="kicker" data-i18n="su_kicker"></div>
+        <h2 data-i18n="su_title"></h2>
+        <p class="intro" data-i18n="su_intro"></p>
+      </div>
+      <!-- Formulaire géré par Netlify Forms une fois le site en ligne (voir GUIDE-ADMIN.md) -->
+      <form id="form" name="inscription" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="inscription">
+        <input type="hidden" name="langue" value="">
+        <p hidden><label>Ne pas remplir : <input name="bot-field"></label></p>
+        <div class="row">
+          <label><span data-i18n="f_name"></span><input name="nom" required autocomplete="name"></label>
+          <label><span data-i18n="f_email"></span><input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <div class="row">
+          <label><span data-i18n="f_media"></span><input name="media"></label>
+          <label><span data-i18n="f_status"></span><select name="statut" id="status-select"></select></label>
+        </div>
+        <div class="row">
+          <label><span data-i18n="f_course"></span><select name="formation" id="formation-select"></select></label>
+          <label><span data-i18n="f_format"></span><select name="format" id="format-select"></select></label>
+        </div>
+        <label><span data-i18n="f_msg"></span><textarea name="message" rows="3"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent"><span data-i18n="f_consent"></span></label>
+        <button class="btn primary" type="submit" data-i18n="f_submit"></button>
+        <div class="ok" id="ok" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker" data-i18n="ct_kicker"></div><h2 data-i18n="ct_title"></h2></div>
+        <p data-i18n="ct_intro"></p>
+      </div>
+      <div class="contact-grid" id="contact-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap follow">
+    <div>
+      <div class="logo">World Media <span>Sport</span></div>
+      <p data-i18n="follow_text"></p>
+    </div>
+    <div>
+      <div class="kicker" data-i18n="follow_title"></div>
+      <div class="social" id="social"></div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span id="year"></span> World Media Sport — <span data-i18n="foot_tag"></span></span>
+    <span data-i18n="foot_links"></span>
+  </div>
+</footer>
+
+<dialog id="modal"><div class="modal" id="modal-body"></div></dialog>
+<dialog id="learn"><div class="learn" id="learn-body"></div></dialog>
+<script src="md.js"></script>
+
+<script>
+/* =========================================================
+   TEXTES DU SITE — FR / AR
+   ========================================================= */
+const T = {
+  fr: {
+    page_title:"World Media Sport — Formations journalistes, photographes, caméramans et monteurs",
+    lang_switch:"عربي",
+    nav_courses:"Formations", nav_quiz:"Quiz", nav_formats:"Formats", nav_method:"Méthode", nav_faq:"FAQ", nav_signup:"Inscription",
+    cta_signup:"S'inscrire",
+    nav_videos:"Vidéos", vid_kicker:"Galerie vidéo", vid_title:"Toutes nos vidéos",
+    vid_feat:"Vidéo à la une", vid_watch:"▶ Regarder", vid_all:"Voir toutes les vidéos →",
+    vid_intro:"Des tutoriels courts pour progresser à votre rythme, entre deux sessions de formation.",
+    vid_in_fr:"", vid_soon:"Bientôt disponible", vid_soon_msg:"Cette vidéo sera bientôt en ligne. Revenez vite !",
+    launch:"🎉 Offre de lancement : toutes les formations sont gratuites",
+    hero_kicker:"Journalisme · Photo · Caméra · Montage",
+    hero_title:"Écrire, photographier, filmer, <em>monter</em> : tous les métiers de l'info sportive.",
+    hero_lead:"Des formations pratiques pour les journalistes, photographes, caméramans et monteurs vidéo : photo de sport, prise de vue, montage, vérification, vidéo mobile et sécurité. En présentiel, en ligne ou directement dans votre rédaction.",
+    hero_cta1:"Voir le catalogue →", hero_cta2:"Réserver ma place gratuite",
+    front_edition:"Édition du jour", front_title:"Vérifier une image en moins de 5 minutes", front_data:"Data", front_field:"Terrain",
+    stat1:"modules thématiques", stat2:"formats au choix", stat3:"de pratique par session", stat4:"attestation par parcours",
+    cat_kicker:"Catalogue", cat_title:"Nos formations",
+    cat_intro:"Filtrez par thème ou cherchez un mot-clé. Cliquez sur « Programme » pour le détail.",
+    search_ph:"Rechercher une formation…", empty:"Aucune formation ne correspond à votre recherche.",
+    all:"Toutes", free:"Gratuit", programme:"Programme →", prog_title:"Programme", signup_course:"S'inscrire à cette formation",
+    quiz_kicker:"Quiz", quiz_title:"Testez-vous en 2 minutes",
+    quiz_intro:"Choisissez votre spécialité : les questions sont tirées au hasard à chaque partie. Rejouez pour en découvrir de nouvelles !",
+    q_question:"Question", q_result:"Résultat", q_good:"✅ Bonne réponse !", q_bad:"❌ Pas tout à fait.",
+    q_next:"Question suivante →", q_see:"Voir mon résultat", q_retry:"Refaire le quiz", q_reco:"Formation recommandée :",
+    q_tf:"Vrai ou faux ?", q_bank:(n, k) => n > k ? `${n} questions · ${k} tirées au hasard` : `${n} questions`,
+    q_perfect:"Sans faute ! Vous avez déjà de solides réflexes.",
+    q_good_score:"Bon score ! Quelques points à consolider.",
+    q_low:"Il y a matière à progresser — c'est exactement le but de nos formations.",
+    fmt_kicker:"Formats", fmt_title:"Apprendre comme vous travaillez",
+    fmt1_t:"Présentiel", fmt1_d:"Ateliers intensifs de 1 à 3 jours en petits groupes (12 personnes max), avec exercices sur des cas réels.",
+    fmt2_t:"En ligne", fmt2_d:"Classes virtuelles en direct + replays, compatibles avec les horaires décalés des rédactions.",
+    fmt3_t:"Intra-rédaction", fmt3_d:"Programme sur mesure dans vos locaux, adapté à vos outils, à votre ligne éditoriale et à vos équipes.",
+    met_kicker:"Méthode", met_title:"Du cas réel à la publication",
+    step1_n:"ÉTAPE 1", step1_t:"Diagnostic", step1_d:"Un questionnaire court pour situer votre niveau et vos besoins.",
+    step2_n:"ÉTAPE 2", step2_t:"Pratique", step2_d:"Exercices sur de vrais contenus : rumeurs, jeux de données, reportages.",
+    step3_n:"ÉTAPE 3", step3_t:"Production", step3_d:"Vous repartez avec un sujet, une enquête ou un format prêt à publier.",
+    step4_n:"ÉTAPE 4", step4_t:"Suivi", step4_d:"Ressources, fiches outils et un point de suivi un mois après.",
+    faq_kicker:"FAQ", faq_title:"Questions fréquentes",
+    faq1_q:"Faut-il avoir une carte de presse ?", faq1_a:"Non. Les formations s'adressent aux journalistes, photographes, caméramans et monteurs vidéo, salariés ou indépendants, aux étudiants et aux professionnels de la communication.",
+    faq2_q:"Les formations sont-elles payantes ?", faq2_a:"Non, pas pour le moment : dans le cadre de notre offre de lancement, toutes les formations sont gratuites. Les places étant limitées, nous vous conseillons de réserver rapidement.",
+    faq3_q:"Quel matériel prévoir ?", faq3_a:"Un ordinateur portable suffit pour la plupart des modules. Pour la photo et la prise de vue, venez avec votre appareil ou votre caméra (du matériel peut être prêté). Pour le montage, un logiciel gratuit comme DaVinci Resolve suffit pour commencer.",
+    faq4_q:"Reçoit-on une attestation ?", faq4_a:"Oui, une attestation de fin de formation est remise à chaque participant ayant suivi l'intégralité du parcours.",
+    su_kicker:"Inscription", su_title:"Réservez votre place",
+    su_intro:"Remplissez le formulaire : nous revenons vers vous sous 48 h avec les dates disponibles et les modalités.",
+    f_name:"Nom complet", f_email:"E-mail", f_media:"Média / structure", f_status:"Statut", f_course:"Formation", f_format:"Format", f_msg:"Message (facultatif)", f_submit:"Envoyer ma demande",
+    statuses:["Journaliste salarié·e","Pigiste / indépendant·e","Photographe","Caméraman / JRI","Monteur·se vidéo","Étudiant·e","Rédaction (groupe)","Autre"],
+    formats:["Présentiel","En ligne","Intra-rédaction"],
+    f_err:"Merci d'indiquer votre nom et une adresse e-mail valide.",
+    f_ok:(n, c) => `Merci ${n} ! Votre demande pour « ${c} » a bien été envoyée. Nous revenons vers vous rapidement.`,
+    f_demo:(n, c) => `Merci ${n} ! (Aperçu local : la demande pour « ${c} » n'est pas envoyée. L'envoi fonctionnera une fois le site en ligne sur Netlify.)`,
+    f_fail:"L'envoi a échoué. Réessayez dans un instant ou contactez-nous directement.",
+    f_sending:"Envoi en cours…",
+    offline:"Ouvert directement depuis l'ordinateur, le site ne peut pas charger ses contenus (vidéos, articles, e-learning). Lancez apercu-local.ps1 ou consultez la version en ligne.",
+    ar_kicker:"Articles", ar_title:"Nos derniers articles",
+    ar_intro:"Conseils pratiques, méthodes et actualités du journalisme sportif, de la photo, de la vidéo et du montage.",
+    ar_read:"Lire l'article →", ar_all:"Tous les articles →",
+    nav_elearn:"E-learning", el_kicker:"E-learning", el_title:"Apprenez en ligne, à votre rythme",
+    el_intro:"Des modules courts et gratuits : leçons, vidéos, quiz final et attestation de réussite. Votre progression est enregistrée sur cet appareil.",
+    el_lessons:n => `${n} leçons`, el_cert_badge:"Attestation", el_online:"100 % en ligne",
+    el_start:"Commencer →", el_continue:"Continuer →", el_review:"Revoir le module", el_done_badge:"✓ Module réussi",
+    el_progress:"Progression", el_lesson:"Leçon", el_quiz:"Quiz final", el_cert:"Attestation", el_close:"Fermer",
+    el_prev:"← Précédent", el_next:"Leçon suivante →", el_to_quiz:"Passer au quiz →",
+    el_quiz_intro:"Répondez aux 3 questions. Il faut au moins 2 bonnes réponses pour obtenir l'attestation.",
+    el_validate:"Valider mes réponses", el_answer_all:"Répondez à toutes les questions.",
+    el_pass:s => `Bravo ! ${s}/3 — vous avez réussi le module.`,
+    el_fail:s => `${s}/3 — il faut au moins 2 bonnes réponses. Relisez les leçons et réessayez.`,
+    el_retry:"Réessayer", el_get_cert:"Obtenir mon attestation →",
+    el_cert_locked:"Réussissez le quiz final pour débloquer votre attestation.",
+    el_cert_intro:"Indiquez votre nom tel qu'il doit apparaître sur l'attestation.",
+    el_name_ph:"Votre nom complet", el_make_cert:"Afficher l'attestation", el_print:"Imprimer / Enregistrer en PDF",
+    cert_title:"Attestation de réussite", cert_given:"décernée à",
+    cert_for:"pour avoir suivi avec succès le module e-learning", cert_date:"Le",
+    follow_title:"Suivez-nous", follow_text:"Conseils, vidéos et dates des prochaines sessions : rejoignez la communauté World Media Sport.",
+    share:"Partager :", copy_link:"Copier le lien", copied:"Lien copié !",
+    foot_tag:"Formations journalistes, photographes, caméramans et monteurs",
+    foot_links:`<a href="mentions-legales.html?lang=fr">Mentions légales</a> · <a href="confidentialite.html?lang=fr">Confidentialité</a> · <a href="#contact">Contact</a>`,
+    f_consent:`J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="confidentialite.html?lang=fr" target="_blank">politique de confidentialité</a>.`,
+    f_err_consent:"Merci d'accepter la politique de confidentialité pour envoyer votre demande.",
+    ct_kicker:"Contact", ct_title:"Une question ? Parlons-en",
+    ct_intro:"Notre équipe vous répond pour toute question sur les formations, les inscriptions ou les sessions en rédaction.",
+    ct_email:"E-mail", ct_phone:"Téléphone", ct_whatsapp:"WhatsApp", ct_whatsapp_btn:"Écrire sur WhatsApp →",
+    ct_address:"Adresse", ct_hours:"Horaires", todo:"À compléter",
+    cats:{photo:"Photographie", camera:"Prise de vue", edit:"Montage", verif:"Vérification", data:"Données", video:"Vidéo", digital:"Numérique", secu:"Sécurité", writing:"Écriture", audio:"Audio", news:"Actualités"},
+    levels:{all:"Tous niveaux", mid:"Intermédiaire", beg:"Débutant"},
+    days:n => `${n} jour${n > 1 ? "s" : ""}`,
+    date_locale:"fr-FR",
+  },
+  ar: {
+    page_title:"World Media Sport — دورات للصحفيين والمصورين والمونتيرين",
+    lang_switch:"FR",
+    nav_courses:"الدورات", nav_quiz:"اختبارات", nav_formats:"الصيغ", nav_method:"المنهجية", nav_faq:"أسئلة شائعة", nav_signup:"التسجيل",
+    cta_signup:"سجّل الآن",
+    nav_videos:"فيديوهات", vid_kicker:"معرض الفيديو", vid_title:"جميع فيديوهاتنا",
+    vid_feat:"فيديو مميّز", vid_watch:"▶ شاهد", vid_all:"شاهد جميع الفيديوهات ←",
+    vid_intro:"دروس قصيرة لتتقدّم بالوتيرة التي تناسبك، بين حصة تدريبية وأخرى.",
+    vid_in_fr:"بالفرنسية", vid_soon:"قريبًا", vid_soon_msg:"سيُنشر هذا الفيديو قريبًا. عُد لزيارتنا!",
+    launch:"🎉 عرض الانطلاق: جميع الدورات مجانية",
+    hero_kicker:"صحافة · تصوير فوتوغرافي · كاميرا · مونتاج",
+    hero_title:"الكتابة، التصوير، الكاميرا، <em>المونتاج</em>: كل مهن الإعلام الرياضي.",
+    hero_lead:"دورات تطبيقية للصحفيين والمصورين الفوتوغرافيين ومصوري الكاميرا والمونتيرين: التصوير الرياضي، التصوير بالكاميرا، المونتاج، التحقق من الأخبار، الفيديو بالهاتف والسلامة. حضوريًا، عن بُعد، أو داخل مؤسستكم.",
+    hero_cta1:"تصفّح الدورات ←", hero_cta2:"احجز مقعدك المجاني",
+    front_edition:"عدد اليوم", front_title:"تحقّق من صورة في أقل من 5 دقائق", front_data:"بيانات", front_field:"ميدان",
+    stat1:"دورات موضوعاتية", stat2:"صيغ للاختيار", stat3:"تطبيق عملي في كل حصة", stat4:"شهادة لكل مسار",
+    cat_kicker:"الدورات", cat_title:"دوراتنا التدريبية",
+    cat_intro:"صفِّ حسب الموضوع أو ابحث بكلمة مفتاحية. انقر على «البرنامج» لمعرفة التفاصيل.",
+    search_ph:"ابحث عن دورة…", empty:"لا توجد دورة مطابقة لبحثك.",
+    all:"الكل", free:"مجاني", programme:"البرنامج ←", prog_title:"البرنامج", signup_course:"سجّل في هذه الدورة",
+    quiz_kicker:"اختبارات", quiz_title:"اختبر نفسك في دقيقتين",
+    quiz_intro:"اختر تخصّصك: تُختار الأسئلة عشوائيًا في كل مرة. أعد اللعب لتكتشف أسئلة جديدة!",
+    q_question:"السؤال", q_result:"النتيجة", q_good:"✅ إجابة صحيحة!", q_bad:"❌ ليس تمامًا.",
+    q_next:"السؤال التالي ←", q_see:"عرض نتيجتي", q_retry:"أعد الاختبار", q_reco:"الدورة المقترحة:",
+    q_tf:"صحيح أم خطأ؟", q_bank:(n, k) => `${n} ${n <= 10 ? "أسئلة" : "سؤالًا"}` + (n > k ? ` · ${k} تُختار عشوائيًا` : ""),
+    q_perfect:"علامة كاملة! لديك ردود فعل مهنية متينة.",
+    q_good_score:"نتيجة جيدة! بعض النقاط تحتاج إلى تعزيز.",
+    q_low:"هناك مجال للتحسّن — وهذا بالضبط هدف دوراتنا.",
+    fmt_kicker:"الصيغ", fmt_title:"تعلّم كما تعمل",
+    fmt1_t:"حضوري", fmt1_d:"ورشات مكثفة من يوم إلى 3 أيام ضمن مجموعات صغيرة (12 مشاركًا كحد أقصى)، مع تمارين على حالات حقيقية.",
+    fmt2_t:"عن بُعد", fmt2_d:"حصص افتراضية مباشرة مع إمكانية إعادة المشاهدة، تتلاءم مع مواعيد العمل المتغيّرة في غرف الأخبار.",
+    fmt3_t:"داخل المؤسسة", fmt3_d:"برنامج مُصمَّم حسب الطلب في مقرّكم، يتكيّف مع أدواتكم وخطّكم التحريري وفرقكم.",
+    met_kicker:"المنهجية", met_title:"من الحالة الواقعية إلى النشر",
+    step1_n:"المرحلة 1", step1_t:"التشخيص", step1_d:"استبيان قصير لتحديد مستواك واحتياجاتك.",
+    step2_n:"المرحلة 2", step2_t:"التطبيق", step2_d:"تمارين على محتويات حقيقية: شائعات، قواعد بيانات، روبورتاجات.",
+    step3_n:"المرحلة 3", step3_t:"الإنتاج", step3_d:"تغادر ومعك موضوع أو تحقيق أو مادة جاهزة للنشر.",
+    step4_n:"المرحلة 4", step4_t:"المتابعة", step4_d:"موارد، بطاقات أدوات، وجلسة متابعة بعد شهر.",
+    faq_kicker:"أسئلة شائعة", faq_title:"الأسئلة المتكررة",
+    faq1_q:"هل يجب أن أملك بطاقة صحفية؟", faq1_a:"لا. الدورات موجّهة للصحفيين والمصورين الفوتوغرافيين ومصوري الكاميرا والمونتيرين، موظفين أو مستقلين، وللطلبة ومهنيي التواصل.",
+    faq2_q:"هل الدورات مدفوعة؟", faq2_a:"لا، ليس حاليًا: في إطار عرض الانطلاق، جميع الدورات مجانية. المقاعد محدودة، لذا ننصحك بالحجز سريعًا.",
+    faq3_q:"ما المعدات المطلوبة؟", faq3_a:"حاسوب محمول يكفي لمعظم الوحدات. للتصوير الفوتوغرافي وبالكاميرا، أحضر جهازك (يمكن إعارة بعض المعدات). وللمونتاج، يكفي برنامج مجاني مثل DaVinci Resolve للبدء.",
+    faq4_q:"هل نحصل على شهادة؟", faq4_a:"نعم، تُسلَّم شهادة نهاية التكوين لكل مشارك أتمّ المسار كاملًا.",
+    su_kicker:"التسجيل", su_title:"احجز مقعدك",
+    su_intro:"املأ الاستمارة وسنتواصل معك خلال 48 ساعة بالمواعيد المتاحة والتفاصيل.",
+    f_name:"الاسم الكامل", f_email:"البريد الإلكتروني", f_media:"المؤسسة الإعلامية", f_status:"الصفة", f_course:"الدورة", f_format:"الصيغة", f_msg:"رسالة (اختياري)", f_submit:"أرسل طلبي",
+    statuses:["صحفي(ة) موظّف(ة)","صحفي(ة) مستقل(ة)","مصوّر(ة) فوتوغرافي(ة)","مصوّر(ة) كاميرا","مونتير / مونتيرة","طالب(ة)","غرفة أخبار (مجموعة)","أخرى"],
+    formats:["حضوري","عن بُعد","داخل المؤسسة"],
+    f_err:"يرجى إدخال اسمك وبريد إلكتروني صالح.",
+    f_ok:(n, c) => `شكرًا ${n}! تم إرسال طلبك لدورة «${c}». سنتواصل معك قريبًا.`,
+    f_demo:(n, c) => `شكرًا ${n}! (معاينة محلية: لم يتم إرسال طلب دورة «${c}». سيعمل الإرسال بعد نشر الموقع على Netlify.)`,
+    f_fail:"فشل الإرسال. أعد المحاولة بعد قليل أو تواصل معنا مباشرة.",
+    f_sending:"جارٍ الإرسال…",
+    offline:"عند فتح الموقع مباشرة من الحاسوب، لا يمكنه تحميل محتوياته (الفيديوهات، المقالات، التعلّم الإلكتروني). شغّل apercu-local.ps1 أو تصفّح النسخة المنشورة على الإنترنت.",
+    ar_kicker:"مقالات", ar_title:"آخر مقالاتنا",
+    ar_intro:"نصائح عملية ومناهج وأخبار الصحافة الرياضية والتصوير والفيديو والمونتاج.",
+    ar_read:"اقرأ المقال ←", ar_all:"جميع المقالات ←",
+    nav_elearn:"التعلّم عن بُعد", el_kicker:"التعلّم الإلكتروني", el_title:"تعلّم عبر الإنترنت، بالوتيرة التي تناسبك",
+    el_intro:"وحدات قصيرة ومجانية: دروس، فيديوهات، اختبار نهائي وشهادة إتمام. يُحفظ تقدّمك على هذا الجهاز.",
+    el_lessons:n => `${n} دروس`, el_cert_badge:"شهادة", el_online:"عبر الإنترنت بالكامل",
+    el_start:"ابدأ ←", el_continue:"تابع ←", el_review:"راجع الوحدة", el_done_badge:"✓ تم اجتياز الوحدة",
+    el_progress:"التقدّم", el_lesson:"الدرس", el_quiz:"الاختبار النهائي", el_cert:"الشهادة", el_close:"إغلاق",
+    el_prev:"→ السابق", el_next:"الدرس التالي ←", el_to_quiz:"إلى الاختبار ←",
+    el_quiz_intro:"أجب عن الأسئلة الثلاثة. يلزم إجابتان صحيحتان على الأقل للحصول على الشهادة.",
+    el_validate:"تأكيد إجاباتي", el_answer_all:"أجب عن جميع الأسئلة.",
+    el_pass:s => `أحسنت! ${s}/3 — لقد نجحت في الوحدة.`,
+    el_fail:s => `${s}/3 — يلزم إجابتان صحيحتان على الأقل. راجع الدروس وأعد المحاولة.`,
+    el_retry:"أعد المحاولة", el_get_cert:"احصل على شهادتي ←",
+    el_cert_locked:"انجح في الاختبار النهائي لفتح شهادتك.",
+    el_cert_intro:"اكتب اسمك كما يجب أن يظهر على الشهادة.",
+    el_name_ph:"اسمك الكامل", el_make_cert:"عرض الشهادة", el_print:"طباعة / حفظ PDF",
+    cert_title:"شهادة إتمام", cert_given:"تُمنح إلى",
+    cert_for:"لإتمامه بنجاح وحدة التعلّم الإلكتروني", cert_date:"بتاريخ",
+    follow_title:"تابعونا", follow_text:"نصائح وفيديوهات ومواعيد الدورات القادمة: انضمّوا إلى مجتمع World Media Sport.",
+    share:"شارك:", copy_link:"نسخ الرابط", copied:"تم نسخ الرابط!",
+    foot_tag:"دورات للصحفيين والمصورين والمونتيرين",
+    foot_links:`<a href="mentions-legales.html?lang=ar">الإشعارات القانونية</a> · <a href="confidentialite.html?lang=ar">سياسة الخصوصية</a> · <a href="#contact">اتصل بنا</a>`,
+    f_consent:`أوافق على استخدام بياناتي لمعالجة طلبي، وفقًا لـ<a href="confidentialite.html?lang=ar" target="_blank">سياسة الخصوصية</a>.`,
+    f_err_consent:"يرجى قبول سياسة الخصوصية لإرسال طلبك.",
+    ct_kicker:"اتصل بنا", ct_title:"لديك سؤال؟ لنتحدّث",
+    ct_intro:"يجيبك فريقنا عن كل أسئلتك حول الدورات والتسجيل والحصص داخل المؤسسات الإعلامية.",
+    ct_email:"البريد الإلكتروني", ct_phone:"الهاتف", ct_whatsapp:"واتساب", ct_whatsapp_btn:"راسلنا على واتساب ←",
+    ct_address:"العنوان", ct_hours:"أوقات العمل", todo:"يُستكمل",
+    cats:{photo:"التصوير الفوتوغرافي", camera:"التصوير بالكاميرا", edit:"المونتاج", verif:"التحقق", data:"البيانات", video:"الفيديو", digital:"الرقمي", secu:"السلامة", writing:"الكتابة", audio:"الصوت", news:"أخبار"},
+    levels:{all:"جميع المستويات", mid:"متوسط", beg:"مبتدئ"},
+    days:n => n === 1 ? "يوم واحد" : n === 2 ? "يومان" : `${n} أيام`,
+    date_locale:"ar-MA",
+  }
+};
+
+/* =========================================================
+   FORMATIONS
+   ========================================================= */
+// Offre de lancement (reglage "Formations gratuites" dans /admin)
+let FREE_LAUNCH = true;
+
+const courses = [
+  {id:"photo-sport", cat:"photo", level:"beg", days:2, price:650,
+   fr:{t:"Photographie de sport", d:"Figer l'action, anticiper le geste décisif et livrer des images publiables dès la fin du match.",
+       p:["Réglages : vitesse, ouverture, ISO, autofocus continu","Choisir sa position et anticiper l'action","Rafale, téléobjectif et lumière difficile (stade, salle, nuit)","Tri, retouche rapide et envoi à la rédaction"]},
+   ar:{t:"التصوير الرياضي", d:"تجميد الحركة، توقّع اللقطة الحاسمة، وتسليم صور جاهزة للنشر فور انتهاء المباراة.",
+       p:["الإعدادات: سرعة الغالق، فتحة العدسة، ISO، التركيز التلقائي المستمر","اختيار موقع التصوير وتوقّع الحركة","التصوير المتتابع، العدسة المقرِّبة والإضاءة الصعبة (ملعب، قاعة، ليل)","الفرز والتعديل السريع والإرسال إلى غرفة الأخبار"]}},
+  {id:"photojournalisme", cat:"photo", level:"mid", days:2, price:690,
+   fr:{t:"Photojournalisme & reportage", d:"Raconter une histoire en images : composition, série photo, légendes et éthique de l'image.",
+       p:["Composition et lecture de l'image","Construire une série ou un portfolio","Légendes, métadonnées IPTC et droits","Éthique : retouche, mise en scène, droit à l'image"]},
+   ar:{t:"التصوير الصحفي والروبورتاج", d:"رواية قصة بالصور: التكوين، السلسلة الفوتوغرافية، التعليقات وأخلاقيات الصورة.",
+       p:["تكوين الصورة وقراءتها","بناء سلسلة صور أو ملف أعمال","التعليقات على الصور وبيانات IPTC والحقوق","الأخلاقيات: التعديل، الإخراج المصطنع، الحق في الصورة"]}},
+  {id:"camera", cat:"camera", level:"beg", days:3, price:890,
+   fr:{t:"Caméraman / JRI de terrain", d:"Maîtriser la caméra en reportage : cadrage, mouvements, son et lumière, seul ou en équipe.",
+       p:["Valeurs de plan et règle des tiers","Exposition, balance des blancs, mise au point","Mouvements de caméra, trépied et stabilisateur","Prise de son : micro-cravate, perche, ambiance"]},
+   ar:{t:"مصوّر كاميرا / صحفي مصوّر ميداني", d:"إتقان الكاميرا في الروبورتاج: التأطير، الحركات، الصوت والإضاءة، منفردًا أو ضمن فريق.",
+       p:["أحجام اللقطات وقاعدة الأثلاث","التعريض، توازن الأبيض، ضبط التركيز","حركات الكاميرا، الحامل الثلاثي والمثبّت","التقاط الصوت: الميكروفون اللاقط، العصا، صوت المحيط"]}},
+  {id:"multicam", cat:"camera", level:"mid", days:3, price:990,
+   fr:{t:"Captation sportive multicaméra", d:"Filmer un match ou un événement à plusieurs caméras, du placement des postes à la réalisation.",
+       p:["Plan de caméras et placement autour du terrain","Suivre l'action : zoom, panoramique, anticipation","Communication avec la régie et intercom","Ralentis, replays et plans de coupe"]},
+   ar:{t:"التصوير الرياضي متعدد الكاميرات", d:"تصوير مباراة أو حدث بعدة كاميرات، من توزيع المواقع إلى الإخراج.",
+       p:["مخطط الكاميرات وتوزيعها حول الملعب","متابعة الحركة: التقريب، الاستدارة، التوقّع","التواصل مع غرفة الإخراج ونظام الاتصال الداخلي","اللقطات البطيئة والإعادات ولقطات القطع"]}},
+  {id:"montage", cat:"edit", level:"beg", days:3, price:890,
+   fr:{t:"Montage vidéo : les fondamentaux", d:"Monter un reportage clair et rythmé avec un logiciel professionnel (DaVinci Resolve ou Premiere Pro).",
+       p:["Organiser ses rushes et son projet","Les règles du raccord et le rythme","Son : niveaux, voix off, musique","Titres, sous-titres et export pour le web et la TV"]},
+   ar:{t:"المونتاج: الأساسيات", d:"مونتاج روبورتاج واضح وإيقاعي ببرنامج احترافي (DaVinci Resolve أو Premiere Pro).",
+       p:["تنظيم المادة المصوّرة والمشروع","قواعد الربط بين اللقطات والإيقاع","الصوت: المستويات، التعليق الصوتي، الموسيقى","العناوين والترجمة النصية والتصدير للويب والتلفزيون"]}},
+  {id:"montage-pro", cat:"edit", level:"mid", days:2, price:720,
+   fr:{t:"Montage d'actualité & formats réseaux", d:"Monter vite et bien : résumés de match, formats verticaux, étalonnage et habillage.",
+       p:["Monter un résumé de match en temps limité","Formats verticaux et sous-titres incrustés","Étalonnage de base et correction colorimétrique","Habillage graphique, droits musicaux et images d'archives"]},
+   ar:{t:"مونتاج الأخبار وصيغ شبكات التواصل", d:"مونتاج سريع ومتقن: ملخصات المباريات، الصيغ العمودية، تصحيح الألوان والتغليف البصري.",
+       p:["مونتاج ملخص مباراة في وقت محدود","الصيغ العمودية والترجمة المدمجة","تصحيح الألوان الأساسي","التغليف الغرافيكي، حقوق الموسيقى والصور الأرشيفية"]}},
+  {id:"fact", cat:"verif", level:"all", days:2, price:690,
+   fr:{t:"Fact-checking & OSINT", d:"Vérifier images, vidéos et comptes sociaux avec les outils de recherche en sources ouvertes.",
+       p:["Recherche d'image inversée et métadonnées","Géolocalisation et chronolocalisation","Analyse de comptes et de réseaux de désinformation","Rédiger un article de vérification"]},
+   ar:{t:"التحقق من الأخبار والمصادر المفتوحة (OSINT)", d:"التحقق من الصور والفيديوهات وحسابات التواصل الاجتماعي بأدوات البحث في المصادر المفتوحة.",
+       p:["البحث العكسي عن الصور والبيانات الوصفية","تحديد الموقع الجغرافي والزمني","تحليل الحسابات وشبكات التضليل","كتابة مقال تحقّق"]}},
+  {id:"data", cat:"data", level:"mid", days:3, price:990,
+   fr:{t:"Journalisme de données", d:"Trouver, nettoyer, analyser et visualiser des données pour en tirer des histoires.",
+       p:["Sources de données publiques","Nettoyage avec un tableur","Statistiques de base pour journalistes","Visualisation et cartographie"]},
+   ar:{t:"صحافة البيانات", d:"إيجاد البيانات وتنظيفها وتحليلها وتصويرها لاستخلاص قصص منها.",
+       p:["مصادر البيانات العمومية","التنظيف باستخدام جدول بيانات","إحصاءات أساسية للصحفيين","التصوير البياني والخرائط"]}},
+  {id:"mojo", cat:"video", level:"beg", days:2, price:650,
+   fr:{t:"Journalisme mobile (MoJo)", d:"Tourner, monter et publier un reportage vidéo complet avec un smartphone.",
+       p:["Cadrage, lumière et son","Interview en conditions réelles","Montage sur mobile","Formats verticaux pour les réseaux"]},
+   ar:{t:"صحافة الهاتف المحمول (MoJo)", d:"تصوير ومونتاج ونشر روبورتاج فيديو كامل بهاتف ذكي.",
+       p:["التأطير والإضاءة والصوت","إجراء مقابلة في ظروف حقيقية","المونتاج على الهاتف","الصيغ العمودية لشبكات التواصل"]}},
+  {id:"ia", cat:"digital", level:"all", days:1, price:420,
+   fr:{t:"IA générative en rédaction", d:"Utiliser l'IA de façon utile et responsable : recherche, transcription, synthèse, limites.",
+       p:["Panorama des outils et de leurs limites","Transcription et traduction","Détection de contenus générés","Charte d'usage en rédaction"]},
+   ar:{t:"الذكاء الاصطناعي التوليدي في غرفة الأخبار", d:"استخدام الذكاء الاصطناعي بشكل مفيد ومسؤول: البحث، التفريغ النصي، التلخيص، والحدود.",
+       p:["نظرة عامة على الأدوات وحدودها","التفريغ النصي والترجمة","كشف المحتويات المولَّدة","ميثاق استخدام داخل غرفة الأخبار"]}},
+  {id:"secu", cat:"secu", level:"all", days:2, price:720,
+   fr:{t:"Sécurité numérique & physique", d:"Protéger vos sources, vos données et vous-même, en ligne comme sur le terrain.",
+       p:["Messageries chiffrées et gestion des mots de passe","Protection des sources","Évaluation des risques avant reportage","Gestion du harcèlement en ligne"]},
+   ar:{t:"السلامة الرقمية والجسدية", d:"حماية مصادرك وبياناتك ونفسك، على الإنترنت وفي الميدان.",
+       p:["تطبيقات المراسلة المشفّرة وإدارة كلمات المرور","حماية المصادر","تقييم المخاطر قبل الروبورتاج","التعامل مع التحرش الإلكتروني"]}},
+  {id:"enquete", cat:"writing", level:"mid", days:3, price:980,
+   fr:{t:"Techniques d'enquête", d:"Construire une enquête de A à Z : hypothèse, documents, sources humaines, publication.",
+       p:["Formuler une hypothèse d'enquête","Registres publics et documents","Approche et protection des sources","Cadre juridique et droit de réponse"]},
+   ar:{t:"تقنيات التحقيق الصحفي", d:"بناء تحقيق من البداية إلى النهاية: الفرضية، الوثائق، المصادر البشرية، النشر.",
+       p:["صياغة فرضية التحقيق","السجلات العمومية والوثائق","التواصل مع المصادر وحمايتها","الإطار القانوني وحق الرد"]}},
+  {id:"ethique", cat:"writing", level:"all", days:1, price:390,
+   fr:{t:"Éthique & déontologie", d:"Cas pratiques autour des chartes, du droit de la presse et des dilemmes du quotidien.",
+       p:["Chartes déontologiques de référence","Vie privée et droit à l'image","Couverture des sujets sensibles","Corrections et transparence"]},
+   ar:{t:"الأخلاقيات وآداب المهنة", d:"حالات تطبيقية حول المواثيق وقانون الصحافة ومعضلات العمل اليومي.",
+       p:["المواثيق الأخلاقية المرجعية","الحياة الخاصة والحق في الصورة","تغطية المواضيع الحساسة","التصحيحات والشفافية"]}},
+  {id:"podcast", cat:"audio", level:"beg", days:2, price:640,
+   fr:{t:"Podcast & reportage audio", d:"Écrire pour l'oreille, enregistrer proprement et monter un épisode narratif.",
+       p:["Écriture audio et narration","Prise de son en extérieur","Montage et mixage","Diffusion et distribution"]},
+   ar:{t:"البودكاست والروبورتاج الصوتي", d:"الكتابة للأذن، التسجيل بجودة، ومونتاج حلقة سردية.",
+       p:["الكتابة الصوتية والسرد","التسجيل الصوتي في الخارج","المونتاج والمزج","البث والتوزيع"]}},
+  {id:"social", cat:"digital", level:"mid", days:1, price:420,
+   fr:{t:"Information sur les réseaux sociaux", d:"Adapter vos contenus à chaque plateforme sans sacrifier la rigueur.",
+       p:["Formats natifs par plateforme","Titres et accroches responsables","Modération et communauté","Mesure d'audience"]},
+   ar:{t:"الإعلام على شبكات التواصل الاجتماعي", d:"تكييف محتوياتك مع كل منصة دون التضحية بالدقة.",
+       p:["الصيغ الأصلية لكل منصة","عناوين ومقدّمات مسؤولة","الإشراف وإدارة المجتمع","قياس الجمهور"]}},
+];
+
+/* =========================================================
+   CONTACT : coordonnees dans content/settings.json (modifiables depuis /admin)
+   ========================================================= */
+let CONTACT = {email:"", phone:"", whatsapp:"", address:{fr:"", ar:""}, hours:{fr:"", ar:""}};
+function renderContact(){
+  const todo = `<span class="todo">${L().todo}</span>`;
+  const card = (icon, label, value, href, ltr) => href && value
+    ? `<a class="ccard" href="${href}" ${href.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}><span class="ci">${icon}</span><small>${label}</small><b class="${ltr ? 'ltr' : ''}">${value}</b></a>`
+    : `<div class="ccard"><span class="ci">${icon}</span><small>${label}</small><b class="${ltr ? 'ltr' : ''}">${value || todo}</b></div>`;
+  const C = CONTACT;
+  document.getElementById('contact-grid').innerHTML = [
+    card('✉️', L().ct_email, C.email, C.email && `mailto:${C.email}`, true),
+    card('📞', L().ct_phone, C.phone, C.phone && `tel:${C.phone.replace(/\s/g, '')}`, true),
+    card('💬', L().ct_whatsapp, C.whatsapp && L().ct_whatsapp_btn, C.whatsapp && `https://wa.me/${C.whatsapp}`),
+    card('📍', L().ct_address, C.address[lang]),
+    card('🕘', L().ct_hours, C.hours[lang]),
+  ].join('');
+}
+
+/* =========================================================
+   RESEAUX SOCIAUX : liens dans content/settings.json (modifiables depuis /admin)
+   ========================================================= */
+let SOCIAL = {};
+const ICONS = {
+  facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg>',
+  instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  youtube:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>',
+  tiktok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a7.6 7.6 0 0 0 4.4 1.4V6.6A4.4 4.4 0 0 1 16.6 2z"/></svg>',
+  x:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.9 2.3h7l4.8 6.4 5.5-6.4zm-1.2 17.9h1.9L7.1 4.2H5.1L17 20.2z"/></svg>',
+  linkedin:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>',
+  whatsapp:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2c.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
+  link:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>',
+};
+const SOCIAL_NAMES = {facebook:"Facebook", instagram:"Instagram", youtube:"YouTube", tiktok:"TikTok", x:"X (Twitter)", linkedin:"LinkedIn", whatsapp:"WhatsApp"};
+function renderSocial(){
+  document.getElementById('social').innerHTML = Object.entries(SOCIAL).filter(([, url]) => url)
+    .map(([k, url]) => `<a class="soc" href="${url}" target="_blank" rel="noopener" aria-label="${SOCIAL_NAMES[k]}" title="${SOCIAL_NAMES[k]}">${ICONS[k]}</a>`).join('');
+}
+// Boutons de partage d'une vidéo (WhatsApp, Facebook, X, copier le lien)
+function shareHTML(title){
+  const url = encodeURIComponent(location.href.split('#')[0] + '#galerie');
+  const txt = encodeURIComponent(title + ' — World Media Sport');
+  const links = [
+    ['whatsapp', `https://wa.me/?text=${txt}%20${url}`],
+    ['facebook', `https://www.facebook.com/sharer/sharer.php?u=${url}`],
+    ['x', `https://twitter.com/intent/tweet?text=${txt}&url=${url}`],
+    ['linkedin', `https://www.linkedin.com/sharing/share-offsite/?url=${url}`],
+  ];
+  return `<div class="share"><b>${L().share}</b>
+    ${links.map(([k, u]) => `<a class="soc" href="${u}" target="_blank" rel="noopener" title="${SOCIAL_NAMES[k]}" aria-label="${SOCIAL_NAMES[k]}">${ICONS[k]}</a>`).join('')}
+    <button class="soc" id="copy-link" title="${L().copy_link}" aria-label="${L().copy_link}">${ICONS.link}</button>
+    <span class="copied" id="copied" hidden>${L().copied}</span></div>`;
+}
+document.addEventListener('click', e => {
+  if (!e.target.closest('#copy-link')) return;
+  const u = location.href.split('#')[0] + '#galerie';
+  const done = () => { const c = document.getElementById('copied'); if (c) c.hidden = false; };
+  try { navigator.clipboard.writeText(u).then(done, done); } catch(err) { done(); }
+});
+
+/* =========================================================
+   VIDEOS : contenu dans content/videos.json (modifiable depuis /admin)
+   ========================================================= */
+let videos = [];
+
+const vgrid = document.getElementById('vgrid');
+const vThumb = v => v.poster ? `background-image:url('${v.poster}')`
+  : v.youtube ? `background-image:url('https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg')` : '';
+// Badge « en français » quand la vidéo n'est pas dans la langue affichée
+const vLangBadge = v => v.lang && v.lang !== lang ? `<span class="soon">${L().vid_in_fr}</span>` : '';
+// Video a la une : celle cochee "A la une" dans l'admin (sinon la premiere)
+let FEATURED_VIDEO = 0;
+function renderVideos(){
+  document.getElementById('videos').hidden = !videos.length;
+  document.getElementById('galerie').hidden = videos.length < 2;
+  if (!videos.length) return;
+  const f = videos[FEATURED_VIDEO];
+  document.getElementById('vfeatured').innerHTML = `
+    <div class="vfeat">
+      <button class="vcard vfeat-thumb" data-v="${FEATURED_VIDEO}" aria-label="${f[lang].t}">
+        <div class="thumb" style="${vThumb(f)}">
+          <span class="play">▶</span>
+          ${f.youtube || f.file ? vLangBadge(f) : `<span class="soon">${L().vid_soon}</span>`}
+        </div>
+      </button>
+      <div class="vfeat-body">
+        <div class="kicker">${L().vid_feat} · ${L().cats[f.cat]}</div>
+        <h2>${f[lang].t}</h2>
+        <p>${f[lang].d}</p>
+        <div class="ctas">
+          <button class="btn primary" data-v="${FEATURED_VIDEO}">${L().vid_watch}</button>
+          <a class="btn" href="#galerie">${L().vid_all}</a>
+        </div>
+      </div>
+    </div>`;
+  vgrid.innerHTML = videos.map((v, i) => i === FEATURED_VIDEO ? '' : `
+    <button class="vcard" data-v="${i}">
+      <div class="thumb" style="${vThumb(v)}">
+        <span class="play">▶</span>
+        ${v.youtube || v.file ? vLangBadge(v) : `<span class="soon">${L().vid_soon}</span>`}
+      </div>
+      <div class="vbody">
+        <span class="tag">${L().cats[v.cat]}</span>
+        <h3>${v[lang].t}</h3>
+        <p>${v[lang].d}</p>
+      </div>
+    </button>`).join('');
+}
+document.addEventListener('click', e => {
+  const card = e.target.closest('[data-v]'); if (!card) return;
+  const v = videos[+card.dataset.v];
+  const media = v.youtube
+    ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${v.youtube}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${v[lang].t}"></iframe>`
+    : v.file
+    ? `<video class="player" src="${v.file}" ${v.poster ? `poster="${v.poster}"` : ''} controls autoplay playsinline></video>`
+    : `<div class="placeholder"><div><div style="font-size:40px">🎬</div>${L().vid_soon_msg}</div></div>`;
+  modal.classList.add('wide');
+  mbody.innerHTML = `
+    <button class="icon-btn close" aria-label="×">✕</button>
+    <div class="kicker">${L().cats[v.cat]}</div>
+    <h2 style="font-size:26px;margin:8px 0 16px">${v[lang].t}</h2>
+    ${media}
+    <p style="color:var(--ink-2);margin-bottom:0">${v[lang].d}</p>
+    ${shareHTML(v[lang].t)}`;
+  modal.showModal();
+});
+
+/* =========================================================
+   E-LEARNING : contenu dans content/elearning.json (modifiable depuis /admin)
+   ========================================================= */
+let ELEARN = [];
+
+// Progression enregistrée dans le navigateur du visiteur
+let prog = {};
+try { prog = JSON.parse(localStorage.getItem('wms-elearn') || '{}') || {}; } catch(e){ prog = {}; }
+const saveProg = () => { try { localStorage.setItem('wms-elearn', JSON.stringify(prog)); } catch(e){} };
+const P = id => (prog[id] = prog[id] || {done:[], score:null, name:''});
+const passed = id => (P(id).score ?? -1) >= 2;
+const pct = c => Math.round((P(c.id).done.length + (passed(c.id) ? 1 : 0)) / (c.lessons.length + 1) * 100);
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+
+function renderElearn(){
+  document.getElementById('elgrid').innerHTML = ELEARN.map(c => {
+    const p = pct(c), st = P(c.id);
+    const label = passed(c.id) ? L().el_review : (st.done.length || st.score !== null) ? L().el_continue : L().el_start;
+    return `<article class="elcard">
+      <div class="top" style="display:flex;justify-content:space-between;align-items:center">
+        <span class="tag">${L().cats[c.cat]}</span><span class="free">${L().free}</span></div>
+      <h3>${c[lang].t}</h3>
+      <p>${c[lang].d}</p>
+      <div class="el-meta"><span>📚 ${L().el_lessons(c.lessons.length)}</span><span>🌐 ${L().el_online}</span><span>🎓 ${L().el_cert_badge}</span></div>
+      <div class="pbar"><i style="width:${p}%"></i></div>
+      <div class="el-meta">${passed(c.id) ? `<span class="el-done">${L().el_done_badge}</span>` : `<span>${L().el_progress} : ${p} %</span>`}</div>
+      <button class="btn primary" data-learn="${c.id}">${label}</button>
+    </article>`;
+  }).join('');
+}
+
+const learn = document.getElementById('learn'), lbody = document.getElementById('learn-body');
+let cur = null, step = 0;
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-learn]'); if (!b) return;
+  cur = ELEARN.find(c => c.id === b.dataset.learn);
+  const st = P(cur.id);
+  // reprendre à la première leçon non terminée
+  step = passed(cur.id) ? 0 : cur.lessons.findIndex((_, i) => !st.done.includes(i));
+  if (step < 0) step = cur.lessons.length;
+  renderLearn(); learn.showModal();
+});
+learn.addEventListener('click', e => { if (e.target === learn) learn.close(); });
+learn.addEventListener('close', () => { if (!learn.open) { lbody.innerHTML = ''; renderElearn(); } });
+
+function renderLearn(){
+  const n = cur.lessons.length, st = P(cur.id), t = cur[lang];
+  const navItem = (i, label, ok, icon) =>
+    `<li><button class="${i === step ? 'cur ' : ''}${ok ? 'ok' : ''}" data-step="${i}"><span class="ic">${ok ? '✓' : icon}</span>${label}</button></li>`;
+  const side = `
+    <aside>
+      <div class="kicker">${L().cats[cur.cat]}</div>
+      <h3>${t.t}</h3>
+      <div class="pbar"><i style="width:${pct(cur)}%"></i></div>
+      <ul class="steps-nav">
+        ${cur.lessons.map((l, i) => navItem(i, l[lang].t, st.done.includes(i), i + 1)).join('')}
+        ${navItem(n, L().el_quiz, passed(cur.id), '?')}
+        ${navItem(n + 1, L().el_cert, false, passed(cur.id) ? '🎓' : '🔒')}
+      </ul>
+    </aside>`;
+  let main = '';
+  if (step < n) {
+    const l = cur.lessons[step];
+    const media = l.youtube
+      ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(l.youtube)}?rel=0" allow="encrypted-media; picture-in-picture" allowfullscreen title="${l[lang].t}"></iframe>`
+      : l.file ? `<video src="${l.file}" controls playsinline></video>` : '';
+    main = `
+      <div class="kicker">${L().el_lesson} ${step + 1} / ${n}</div>
+      <h2>${l[lang].t}</h2>
+      ${media}
+      ${l[lang].h}
+      <div class="lnav">
+        ${step > 0 ? `<button class="btn" data-go="${step - 1}">${L().el_prev}</button>` : '<span></span>'}
+        <button class="btn primary" data-go="${step + 1}" data-done="${step}">${step === n - 1 ? L().el_to_quiz : L().el_next}</button>
+      </div>`;
+  } else if (step === n) {
+    main = `
+      <div class="kicker">${L().el_quiz}</div>
+      <h2>${t.t}</h2>
+      <p>${L().el_quiz_intro}</p>
+      <form id="elq">
+        ${cur.quiz.map((q, i) => `<div class="lq" id="lq${i}"><p>${i + 1}. ${q[lang].q}</p>
+          ${q[lang].a.map((a, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${a}</label>`).join('')}</div>`).join('')}
+        <div id="elq-res"></div>
+        <div class="lnav"><button class="btn" type="button" data-go="${n - 1}">${L().el_prev}</button>
+          <button class="btn primary" type="submit">${L().el_validate}</button></div>
+      </form>`;
+  } else {
+    main = `<div class="kicker">${L().el_cert}</div><h2>${t.t}</h2>` + (passed(cur.id) ? `
+      <p>${L().el_cert_intro}</p>
+      <form class="cert-form" id="cert-form">
+        <input name="n" required maxlength="80" placeholder="${L().el_name_ph}" value="${esc(st.name || '')}" autocomplete="name">
+        <button class="btn primary" type="submit">${L().el_make_cert}</button>
+      </form>
+      <div id="cert-out">${st.name ? certHTML() : ''}</div>`
+      : `<p class="el-result">🔒 ${L().el_cert_locked}</p>
+         <div class="lnav"><span></span><button class="btn primary" data-go="${n}">${L().el_quiz} →</button></div>`);
+  }
+  lbody.innerHTML = side + `<main class="lesson"><button class="icon-btn x" id="learn-x" aria-label="${L().el_close}">✕</button>${main}</main>`;
+  lbody.querySelector('main').scrollTop = 0;
+}
+
+function certHTML(){
+  const st = P(cur.id);
+  const date = new Date().toLocaleDateString(L().date_locale, {day:'numeric', month:'long', year:'numeric'});
+  return `<div class="cert-prev" id="cert">
+      <div class="logo">World Media <span>Sport</span></div>
+      <h3>${L().cert_title}</h3>
+      <div>${L().cert_given}</div>
+      <div class="who">${esc(st.name)}</div>
+      <div>${L().cert_for}</div>
+      <p style="font:700 20px var(--serif);color:var(--ink);margin:10px 0">« ${cur[lang].t} »</p>
+      <div style="color:var(--muted)">${L().cert_date} ${date}</div>
+    </div>
+    <button class="btn primary" id="cert-print">${L().el_print}</button>`;
+}
+
+lbody.addEventListener('click', e => {
+  if (e.target.closest('#learn-x')) { learn.close(); return; }
+  const s = e.target.closest('[data-step]');
+  if (s) { step = +s.dataset.step; renderLearn(); return; }
+  const g = e.target.closest('[data-go]');
+  if (g) {
+    if (g.dataset.done !== undefined) {
+      const d = P(cur.id).done, i = +g.dataset.done;
+      if (!d.includes(i)) { d.push(i); saveProg(); }
+    }
+    step = +g.dataset.go; renderLearn(); return;
+  }
+  if (e.target.closest('#cert-print')) printCert();
+});
+lbody.addEventListener('submit', e => {
+  e.preventDefault();
+  if (e.target.id === 'elq') {
+    const f = e.target, res = document.getElementById('elq-res');
+    const answers = cur.quiz.map((_, i) => f[`q${i}`].value);
+    if (answers.some(a => a === '')) { res.innerHTML = `<p class="el-result">${L().el_answer_all}</p>`; return; }
+    let score = 0;
+    cur.quiz.forEach((q, i) => {
+      const ok = +answers[i] === q.c; if (ok) score++;
+      document.getElementById('lq' + i).className = 'lq ' + (ok ? 'good' : 'bad');
+    });
+    const st = P(cur.id);
+    st.score = Math.max(st.score ?? 0, score); saveProg();
+    const n = cur.lessons.length;
+    res.innerHTML = score >= 2
+      ? `<p class="el-result" style="color:var(--green)">${L().el_pass(score)}</p><button class="btn primary" type="button" data-go="${n + 1}">${L().el_get_cert}</button>`
+      : `<p class="el-result">${L().el_fail(score)}</p><button class="btn" type="button" data-go="${n}">${L().el_retry}</button>`;
+    f.querySelectorAll('input').forEach(i => i.disabled = true);
+    f.querySelector('[type=submit]').remove();
+    lbody.querySelector('aside .pbar i').style.width = pct(cur) + '%';
+  }
+  if (e.target.id === 'cert-form') {
+    const name = e.target.n.value.trim(); if (!name) return;
+    P(cur.id).name = name; saveProg();
+    document.getElementById('cert-out').innerHTML = certHTML();
+  }
+});
+
+// Impression de l'attestation dans une fenêtre dédiée (→ « Enregistrer en PDF »)
+function printCert(){
+  const w = window.open('', '_blank'); if (!w) return;
+  const dir = lang === 'ar' ? 'rtl' : 'ltr';
+  w.document.write(`<!doctype html><html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><title>${L().cert_title}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;600&family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>@page{size:A4 landscape;margin:0}body{margin:0;font:18px ${lang === 'ar' ? 'Cairo' : 'Inter'},sans-serif;color:#16130f;background:#fff}
+    .c{box-sizing:border-box;width:297mm;height:210mm;padding:18mm;display:flex}
+    .in{flex:1;border:8px double #16130f;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+    .logo{font:800 30px Fraunces,serif}.logo span{color:#c8321e}
+    h1{font:800 44px ${lang === 'ar' ? 'Cairo' : 'Fraunces'},serif;margin:10px 0}
+    .who{font:800 46px ${lang === 'ar' ? 'Cairo' : 'Fraunces'},serif;color:#c8321e}
+    .mod{font:700 24px ${lang === 'ar' ? 'Cairo' : 'Fraunces'},serif}.d{color:#7a7266}</style></head>
+    <body><div class="c"><div class="in">${document.getElementById('cert').innerHTML
+      .replace(/<h3>/, '<h1>').replace(/<\/h3>/, '</h1>').replace(/style="[^"]*"/g, '')
+      .replace('<p ', '<p class="mod" ')}</div></div>
+    <script>document.fonts.ready.then(() => setTimeout(() => print(), 300));<\/script></body></html>`);
+  w.document.close();
+}
+
+/* =========================================================
+   QUIZ
+   ========================================================= */
+// Quiz : banques de questions par specialite dans content/quiz.json (modifiables depuis /admin)
+let quizzes = [];
+const TF = {fr:["Vrai", "Faux"], ar:["صحيح", "خطأ"]};
+function normQuiz(z){
+  const t = pick(z, 'title'), s = pick(z, 'sub');
+  return {id:z.id, reco:z.reco, fr:{t:t.fr, s:s.fr}, ar:{t:t.ar, s:s.ar},
+    qs:(z.questions || []).map(q => {
+      const tf = q.type === 'vf';
+      const afr = tf ? TF.fr : (q.answers_fr || []);
+      const aar = tf ? TF.ar : (q.answers_ar && q.answers_ar.length === afr.length ? q.answers_ar : afr);
+      const c = Math.min(Math.max((+q.correct || 1) - 1, 0), afr.length - 1);
+      return {c, tf, fr:{q:q.question_fr || '', a:afr, e:q.explain_fr || ''},
+                     ar:{q:q.question_ar || q.question_fr || '', a:aar, e:q.explain_ar || q.explain_fr || ''}};
+    }).filter(q => q.fr.q && q.fr.a.length >= 2)};
+}
+
+/* =========================================================
+   LOGIQUE
+   ========================================================= */
+let lang = 'fr';
+const L = () => T[lang];
+const root = document.documentElement;
+const priceHTML = c => FREE_LAUNCH ? `<span class="free">${L().free}</span>` : `${c.price} €`;
+
+// ----- Catalogue -----
+const grid = document.getElementById('grid'), filters = document.getElementById('filters'),
+      search = document.getElementById('search'), empty = document.getElementById('empty');
+let currentCat = 'all';
+function renderChips(){
+  filters.querySelectorAll('.chip').forEach(c => c.remove());
+  ['all', ...new Set(courses.map(c => c.cat))].forEach(cat => {
+    const b = document.createElement('button');
+    b.className = 'chip' + (cat === currentCat ? ' active' : '');
+    b.textContent = cat === 'all' ? L().all : L().cats[cat];
+    b.onclick = () => { currentCat = cat; renderChips(); renderCourses(); };
+    filters.insertBefore(b, search);
+  });
+}
+function renderCourses(){
+  const q = search.value.trim().toLowerCase();
+  const list = courses.filter(c => (currentCat === 'all' || c.cat === currentCat) &&
+    (!q || (c[lang].t + c[lang].d + L().cats[c.cat]).toLowerCase().includes(q)));
+  grid.innerHTML = list.map(c => `
+    <article class="course">
+      <div class="top"><span class="tag">${L().cats[c.cat]}</span><span class="level">${L().levels[c.level]}</span></div>
+      <h3>${c[lang].t}</h3>
+      <p>${c[lang].d}</p>
+      <div class="meta"><span>⏱ ${L().days(c.days)}</span><span>${priceHTML(c)}</span></div>
+      <button class="more" data-id="${c.id}">${L().programme}</button>
+    </article>`).join('');
+  empty.style.display = list.length ? 'none' : 'block';
+}
+search.addEventListener('input', renderCourses);
+
+// ----- Fenêtre programme -----
+const modal = document.getElementById('modal'), mbody = document.getElementById('modal-body');
+const sel = document.getElementById('formation-select');
+grid.addEventListener('click', e => {
+  const id = e.target.dataset.id; if (!id) return;
+  const c = courses.find(x => x.id === id), t = c[lang];
+  modal.classList.remove('wide');
+  mbody.innerHTML = `
+    <button class="icon-btn close" aria-label="×">✕</button>
+    <div class="kicker">${L().cats[c.cat]} · ${L().levels[c.level]}</div>
+    <h2 style="font-size:30px;margin-top:8px">${t.t}</h2>
+    <p style="color:var(--ink-2)">${t.d}</p>
+    <h3 style="font-size:18px">${L().prog_title}</h3>
+    <ul>${t.p.map(p => `<li>${p}</li>`).join('')}</ul>
+    <p class="level">${L().days(c.days)} · ${priceHTML(c)}</p>
+    <a class="btn primary" href="#inscription" data-pick="${c.id}">${L().signup_course}</a>`;
+  modal.showModal();
+});
+modal.addEventListener('click', e => {
+  if (e.target === modal || e.target.closest('.close')) modal.close();
+  const pick = e.target.closest('[data-pick]');
+  if (pick){ sel.value = pick.dataset.pick; modal.close(); }
+});
+// Vider la fenêtre à la fermeture (arrête la lecture des vidéos)
+modal.addEventListener('close', () => { if (!modal.open) mbody.innerHTML = ''; });
+
+// ----- Quiz -----
+const qTabs = document.getElementById('quiz-tabs'), qBox = document.getElementById('quiz-box');
+let qz, qi, qScore, qDone = false, qSet = [];
+// Chaque partie tire au hasard Q_PER_GAME questions dans la banque du theme,
+// et melange l'ordre des reponses (sauf Vrai/Faux).
+let Q_PER_GAME = 5;
+const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const isTF = q => q.tf;
+qTabs.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) startQuiz(b.dataset.q); });
+function renderQuizTabs(){
+  qTabs.innerHTML = quizzes.map(z => `<button class="quiz-pick${qz && qz.id === z.id ? ' active' : ''}" data-q="${z.id}"><b>${z[lang].t}</b><span>${z[lang].s}</span><small class="q-bank">${L().q_bank(z.qs.length, Q_PER_GAME)}</small></button>`).join('');
+}
+function startQuiz(id){
+  qz = quizzes.find(z => z.id === id); qi = 0; qScore = 0; qDone = false;
+  qSet = shuffle(qz.qs).slice(0, Q_PER_GAME).map(q => {
+    const idx = q.fr.a.map((_, i) => i);
+    return {q, ord: isTF(q) ? idx : shuffle(idx)};
+  });
+  renderQuizTabs(); showQ();
+}
+function showQ(){
+  const {q, ord} = qSet[qi], t = q[lang], good = ord.indexOf(q.c);
+  qBox.innerHTML = `
+    <div class="q-count">${qz[lang].t} · ${L().q_question} ${qi + 1} / ${qSet.length}</div>
+    <div class="progress"><i style="width:${qi / qSet.length * 100}%"></i></div>
+    <p class="q-text">${isTF(q) ? `<span class="tf-tag">${L().q_tf}</span> ` : ''}${t.q}</p>
+    <div class="answers${isTF(q) ? ' tf' : ''}">${ord.map((k, i) => `<button class="answer" data-i="${i}">${t.a[k]}</button>`).join('')}</div>
+    <div id="q-after"></div>`;
+  qBox.querySelector('.answers').addEventListener('click', e => {
+    const b = e.target.closest('.answer'); if (!b || b.disabled) return;
+    const pick = +b.dataset.i, btns = qBox.querySelectorAll('.answer');
+    btns.forEach(x => x.disabled = true);
+    btns[good].classList.add('good');
+    if (pick === good) qScore++; else b.classList.add('bad');
+    const last = qi === qSet.length - 1;
+    document.getElementById('q-after').innerHTML = `
+      <div class="explain"><b>${pick === good ? L().q_good : L().q_bad}</b> ${t.e}</div>
+      <div class="q-actions"><button class="btn primary" id="q-next">${last ? L().q_see : L().q_next}</button></div>`;
+    document.getElementById('q-next').onclick = () => { if (last) showResult(); else { qi++; showQ(); } };
+  });
+}
+function showResult(){
+  qDone = true;
+  const n = qSet.length, c = courses.find(x => x.id === qz.reco);
+  const msg = qScore === n ? L().q_perfect : qScore >= 3 ? L().q_good_score : L().q_low;
+  qBox.innerHTML = `
+    <div class="q-count">${qz[lang].t} · ${L().q_result}</div>
+    <div class="progress"><i style="width:100%"></i></div>
+    <div class="score" dir="ltr" style="text-align:start">${qScore}/${n}</div>
+    <p class="q-text" style="margin-top:12px">${msg}</p>
+    <p style="color:var(--ink-2)">${L().q_reco} <b>${c[lang].t}</b> — ${c[lang].d}</p>
+    <div class="q-actions" style="justify-content:flex-start">
+      <a class="btn primary" href="#inscription" id="q-sign">${L().signup_course}</a>
+      <button class="btn" id="q-retry">${L().q_retry}</button>
+    </div>`;
+  document.getElementById('q-sign').onclick = () => { sel.value = c.id; };
+  document.getElementById('q-retry').onclick = () => startQuiz(qz.id);
+}
+
+// ----- Formulaire -----
+const fillSelect = (el, items, values) => {
+  const keep = el.selectedIndex;
+  el.innerHTML = items.map((t, i) => `<option value="${values ? values[i] : i}">${t}</option>`).join('');
+  if (keep >= 0) el.selectedIndex = keep;
+};
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, ok = document.getElementById('ok');
+  ok.style.display = 'block';
+  if (!f.nom.value.trim() || !/^\S+@\S+\.\S+$/.test(f.email.value)) { ok.textContent = L().f_err; return; }
+  if (!f.consent.checked) { ok.textContent = L().f_err_consent; return; }
+  const c = courses.find(x => x.id === f.formation.value), name = f.nom.value.trim();
+  // Aperçu local : pas d'envoi
+  if (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    ok.textContent = L().f_demo(name, c[lang].t); f.reset(); return;
+  }
+  // En ligne : envoi à Netlify Forms (textes lisibles plutôt que des codes)
+  const data = new URLSearchParams(new FormData(f));
+  data.set('formation', c.fr.t);
+  data.set('statut', T.fr.statuses[+f.statut.value] || '');
+  data.set('format', T.fr.formats[+f.format.value] || '');
+  data.set('consent', 'oui');
+  data.set('langue', lang);
+  ok.textContent = L().f_sending;
+  fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:data.toString()})
+    .then(r => { if (!r.ok) throw new Error(r.status); ok.textContent = L().f_ok(name, c[lang].t); f.reset(); })
+    .catch(() => { ok.textContent = L().f_fail; });
+});
+
+// ----- Changement de langue -----
+function setLang(l){
+  lang = T[l] ? l : 'fr';
+  root.lang = lang;
+  root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.title = L().page_title;
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.innerHTML = L()[el.dataset.i18n]; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = L()[el.dataset.i18nPh]; });
+  document.getElementById('lang-btn').textContent = L().lang_switch;
+  document.getElementById('today').textContent = new Date().toLocaleDateString(L().date_locale, {day:'numeric', month:'long', year:'numeric'});
+  fillSelect(sel, courses.map(c => c[lang].t), courses.map(c => c.id));
+  fillSelect(document.getElementById('status-select'), L().statuses);
+  fillSelect(document.getElementById('format-select'), L().formats);
+  document.getElementById('ok').style.display = 'none';
+  renderChips(); renderCourses(); renderVideos(); renderElearn(); renderContact(); renderArticles();
+  if (learn.open) renderLearn();
+  if (qz) { renderQuizTabs(); qDone ? showResult() : showQ(); }
+  if (modal.open) modal.close();
+  try { localStorage.setItem('lang', lang); } catch(e){}
+}
+document.getElementById('lang-btn').onclick = () => setLang(lang === 'fr' ? 'ar' : 'fr');
+
+// ----- Articles (aperçu des 6 derniers ; lecture complète sur article.html) -----
+function renderArticles(){
+  document.getElementById('articles').hidden = !ARTICLES.length;
+  const fmt = d => { try { return new Date(d + 'T12:00:00').toLocaleDateString(L().date_locale, {day:'numeric', month:'long', year:'numeric'}); } catch(e){ return d; } };
+  const t = (a, k) => (lang === 'ar' && a[k + '_ar']) || a[k + '_fr'] || '';
+  document.getElementById('agrid').innerHTML = ARTICLES.slice(0, 6).map(a => `
+    <a class="acard" href="article.html?id=${encodeURIComponent(a.id)}&lang=${lang}">
+      <div class="aimg" style="${a.image ? `background-image:url('${mdEsc(a.image)}')` : ''}">${a.image ? '' : (L().cats[a.cat] || '')}</div>
+      <div class="abody">
+        <div class="ameta"><span class="tag">${L().cats[a.cat] || ''}</span><span>${fmt(a.date)}</span></div>
+        <h3>${mdEsc(t(a, 'title'))}</h3>
+        <p>${mdEsc(t(a, 'summary'))}</p>
+        <span class="more">${L().ar_read}</span>
+      </div>
+    </a>`).join('');
+  document.getElementById('all-articles').innerHTML = ARTICLES.length > 6
+    ? `<a class="btn" href="article.html?lang=${lang}">${L().ar_all}</a>` : '';
+}
+
+/* ----- Chargement des contenus (dossier content/, modifiables depuis /admin) -----
+   Les textes arabes laissés vides reprennent automatiquement le texte français. */
+const pick = (o, k) => ({fr: o[k + '_fr'] || '', ar: o[k + '_ar'] || o[k + '_fr'] || ''});
+function normVideo(v){
+  const t = pick(v, 'title'), d = pick(v, 'desc');
+  return {...v, youtube: ytId(v.youtube || ''), fr:{t:t.fr, d:d.fr}, ar:{t:t.ar, d:d.ar}};
+}
+// Accepte un code YouTube ou un lien complet (watch?v=, youtu.be/, shorts/)
+function ytId(s){
+  const m = String(s).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{6,})/);
+  return m ? m[1] : String(s).trim();
+}
+function normCourse(c){
+  const t = pick(c, 'title'), d = pick(c, 'desc');
+  return {id:c.id, cat:c.cat, fr:{t:t.fr, d:d.fr}, ar:{t:t.ar, d:d.ar},
+    lessons:(c.lessons || []).map(l => {
+      const lt = pick(l, 'title'), lb = pick(l, 'body');
+      return {youtube: ytId(l.youtube || ''), file: l.file || '', fr:{t:lt.fr, h:md(lb.fr)}, ar:{t:lt.ar, h:md(lb.ar)}};
+    }),
+    quiz:(c.quiz || []).map(q => ({c:(+q.correct || 1) - 1,
+      fr:{q:q.question_fr || '', a:q.answers_fr || []},
+      ar:{q:q.question_ar || q.question_fr || '', a:(q.answers_ar && q.answers_ar.length ? q.answers_ar : q.answers_fr) || []}}))};
+}
+let ARTICLES = [];
+async function loadContent(){
+  const get = async p => { const r = await fetch(p, {cache:'no-cache'}); if (!r.ok) throw new Error(p); return r.json(); };
+  try {
+    const [v, a, e, s, qz] = await Promise.all(['videos', 'articles', 'elearning', 'settings', 'quiz'].map(n => get(`content/${n}.json`)));
+    quizzes = (qz.items || []).map(normQuiz).filter(z => z.qs.length);
+    Q_PER_GAME = Math.max(1, +qz.per_game || 5);
+    videos = (v.items || []).map(normVideo);
+    FEATURED_VIDEO = Math.max(0, videos.findIndex(x => x.featured));
+    ARTICLES = (a.items || []).filter(x => x.published !== false).sort((x, y) => String(y.date).localeCompare(String(x.date)));
+    ELEARN = (e.items || []).map(normCourse);
+    FREE_LAUNCH = s.free_launch !== false;
+    const c = s.contact || {};
+    CONTACT = {email:c.email || '', phone:c.phone || '', whatsapp:String(c.whatsapp || '').replace(/\D/g, ''),
+               address:pick(c, 'address'), hours:pick(c, 'hours')};
+    SOCIAL = s.social || {};
+  } catch (err) {
+    // Ouvert directement depuis le disque (double-clic) : les navigateurs bloquent la lecture des fichiers de contenu
+    document.getElementById('offline-note').hidden = false;
+  }
+}
+
+// Langue de départ : ?lang=ar dans l'adresse, sinon le dernier choix, sinon la langue du navigateur
+let startLang = new URLSearchParams(location.search).get('lang');
+if (!startLang) { try { startLang = localStorage.getItem('lang'); } catch(e){} }
+if (!startLang) startLang = (navigator.language || '').startsWith('ar') ? 'ar' : 'fr';
+loadContent().then(() => {
+  setLang(startLang);
+  if (quizzes.length) startQuiz(quizzes[0].id); else document.getElementById('quiz').hidden = true;
+  document.getElementById('stat-courses').textContent = courses.length;
+  renderSocial();
+  if (!FREE_LAUNCH) document.getElementById('launch').remove();
+  // arrivée directe sur une ancre (#elearning, #articles…) une fois le contenu affiché
+  if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+});
+
+// ----- Menu mobile & thème -----
+document.getElementById('burger').onclick = () => document.getElementById('menu').classList.toggle('open');
+document.querySelectorAll('#menu a').forEach(a => a.onclick = () => document.getElementById('menu').classList.remove('open'));
+try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch(e){}
+document.getElementById('theme').onclick = () => {
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch(e){}
+};
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

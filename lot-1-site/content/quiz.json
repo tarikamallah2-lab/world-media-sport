@@ -1,0 +1,1121 @@
+{
+  "per_game": 5,
+  "items": [
+    {
+      "id": "sport",
+      "reco": "enquete",
+      "title_fr": "Culture sport",
+      "sub_fr": "Les bases que tout journaliste sportif doit connaître",
+      "title_ar": "ثقافة رياضية",
+      "sub_ar": "الأساسيات التي يجب أن يعرفها كل صحفي رياضي",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Dans quelle ville se sont déroulés les Jeux olympiques d'été 2024 ?",
+          "answers_fr": [
+            "Los Angeles",
+            "Paris",
+            "Tokyo",
+            "Londres"
+          ],
+          "correct": 2,
+          "explain_fr": "Paris a accueilli les JO d'été en 2024, un siècle après ceux de 1924.",
+          "question_ar": "في أي مدينة أقيمت الألعاب الأولمبية الصيفية 2024؟",
+          "answers_ar": [
+            "لوس أنجلوس",
+            "باريس",
+            "طوكيو",
+            "لندن"
+          ],
+          "explain_ar": "احتضنت باريس الألعاب الصيفية سنة 2024، بعد قرن من دورة 1924."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quelle est la distance officielle d'un marathon ?",
+          "answers_fr": [
+            "40 km",
+            "42,195 km",
+            "45 km",
+            "41,5 km"
+          ],
+          "correct": 2,
+          "explain_fr": "42,195 km : distance fixée officiellement en 1921.",
+          "question_ar": "ما هي المسافة الرسمية للماراثون؟",
+          "answers_ar": [
+            "40 كلم",
+            "42,195 كلم",
+            "45 كلم",
+            "41,5 كلم"
+          ],
+          "explain_ar": "42,195 كلم: مسافة اعتُمدت رسميًا سنة 1921."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Combien de joueurs par équipe sont sur le terrain au rugby à XV ?",
+          "answers_fr": [
+            "11",
+            "13",
+            "15",
+            "7"
+          ],
+          "correct": 3,
+          "explain_fr": "15, comme son nom l'indique. Le rugby à XIII en compte 13 et le rugby à 7… 7.",
+          "question_ar": "كم عدد لاعبي كل فريق داخل الملعب في الرغبي بخمسة عشر لاعبًا؟",
+          "answers_ar": [
+            "11",
+            "13",
+            "15",
+            "7"
+          ],
+          "explain_ar": "15، كما يدل اسمه. الرغبي 13 يضم 13 لاعبًا، والرغبي السباعي… 7."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+          "answers_fr": [
+            "France",
+            "Brésil",
+            "Argentine",
+            "Croatie"
+          ],
+          "correct": 3,
+          "explain_fr": "L'Argentine a battu la France aux tirs au but en finale, au Qatar.",
+          "question_ar": "أي بلد فاز بكأس العالم لكرة القدم 2022؟",
+          "answers_ar": [
+            "فرنسا",
+            "البرازيل",
+            "الأرجنتين",
+            "كرواتيا"
+          ],
+          "explain_ar": "فازت الأرجنتين على فرنسا بالضربات الترجيحية في النهائي بقطر."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "En Grand Chelem, combien de sets au maximum dure un match de simple messieurs ?",
+          "answers_fr": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct": 3,
+          "explain_fr": "Les simples messieurs se jouent au meilleur des 5 sets en Grand Chelem.",
+          "question_ar": "في بطولات الغراند سلام، كم عدد المجموعات القصوى في مباراة فردي الرجال؟",
+          "answers_ar": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "explain_ar": "تُلعب مباريات فردي الرجال في الغراند سلام بنظام أفضل 5 مجموعات."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Au football, un match officiel dure 2 × 45 minutes, sans compter le temps additionnel.",
+          "correct": 1,
+          "explain_fr": "Deux mi-temps de 45 minutes, auxquelles l'arbitre ajoute le temps additionnel.",
+          "question_ar": "في كرة القدم، تدوم المباراة الرسمية شوطين من 45 دقيقة، دون احتساب الوقت بدل الضائع.",
+          "explain_ar": "شوطان من 45 دقيقة، يضيف إليهما الحكم الوقت بدل الضائع."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Au basket, combien de points vaut un panier marqué derrière la ligne à 3 points ?",
+          "answers_fr": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correct": 3,
+          "explain_fr": "3 points, d'où son nom. Un lancer franc vaut 1 point, un panier dans la zone 2 points.",
+          "question_ar": "في كرة السلة، كم نقطة تُحتسب لسلة مسجّلة من خلف خط الثلاث نقاط؟",
+          "answers_ar": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "explain_ar": "3 نقاط، ومن هنا جاء اسمه. الرمية الحرة بنقطة، والسلة داخل القوس بنقطتين."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel pays accueille la Coupe d'Afrique des Nations 2025 ?",
+          "answers_fr": [
+            "Égypte",
+            "Maroc",
+            "Côte d'Ivoire",
+            "Sénégal"
+          ],
+          "correct": 2,
+          "explain_fr": "Le Maroc organise la CAN 2025, disputée de décembre 2025 à janvier 2026.",
+          "question_ar": "أي بلد يحتضن كأس أمم إفريقيا 2025؟",
+          "answers_ar": [
+            "مصر",
+            "المغرب",
+            "كوت ديفوار",
+            "السنغال"
+          ],
+          "explain_ar": "ينظّم المغرب كأس أمم إفريقيا 2025، التي تُلعب من دجنبر 2025 إلى يناير 2026."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+          "answers_fr": [
+            "2 ans",
+            "3 ans",
+            "4 ans",
+            "5 ans"
+          ],
+          "correct": 3,
+          "explain_fr": "Tous les 4 ans. Exception : Tokyo 2020, reporté à 2021 à cause de la pandémie.",
+          "question_ar": "كل كم سنة تُقام الألعاب الأولمبية الصيفية؟",
+          "answers_ar": [
+            "سنتان",
+            "3 سنوات",
+            "4 سنوات",
+            "5 سنوات"
+          ],
+          "explain_ar": "كل 4 سنوات. الاستثناء: طوكيو 2020 التي أُجّلت إلى 2021 بسبب الجائحة."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Au tennis, le score de 40-40 s'appelle « égalité ».",
+          "correct": 1,
+          "explain_fr": "À 40-40, il faut ensuite gagner deux points d'affilée pour remporter le jeu.",
+          "question_ar": "في التنس، تُسمّى النتيجة 40-40 «تعادلًا».",
+          "explain_ar": "عند 40-40، يجب الفوز بنقطتين متتاليتين لحسم الشوط."
+        }
+      ]
+    },
+    {
+      "id": "verif",
+      "reco": "fact",
+      "title_fr": "Vérification & fake news",
+      "sub_fr": "Sauriez-vous démasquer une fausse info sportive ?",
+      "title_ar": "التحقق والأخبار الزائفة",
+      "sub_ar": "هل تستطيع كشف خبر رياضي زائف؟",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Une vidéo de bagarre entre supporters devient virale. Votre premier réflexe ?",
+          "answers_fr": [
+            "La publier vite pour être le premier",
+            "Retrouver la source originale et la date",
+            "Se fier au nombre de vues",
+            "Demander l'avis des commentateurs"
+          ],
+          "correct": 2,
+          "explain_fr": "Beaucoup de vidéos virales sont anciennes ou sorties de leur contexte : on remonte d'abord à la source.",
+          "question_ar": "فيديو لشجار بين مشجعين ينتشر بسرعة. ما أول ردّ فعل لديك؟",
+          "answers_ar": [
+            "نشره بسرعة لأكون الأول",
+            "البحث عن المصدر الأصلي والتاريخ",
+            "الاعتماد على عدد المشاهدات",
+            "سؤال المعلّقين عن رأيهم"
+          ],
+          "explain_ar": "كثير من الفيديوهات المنتشرة قديمة أو مُخرجة من سياقها: نعود أولًا إلى المصدر."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "À quoi sert une recherche d'image inversée ?",
+          "answers_fr": [
+            "À améliorer la qualité d'une photo",
+            "À trouver les publications antérieures d'une image",
+            "À supprimer le filigrane",
+            "À traduire le texte d'une image"
+          ],
+          "correct": 2,
+          "explain_fr": "Elle permet de voir si l'image a déjà circulé avant, et dans quel contexte.",
+          "question_ar": "ما فائدة البحث العكسي عن الصور؟",
+          "answers_ar": [
+            "تحسين جودة الصورة",
+            "إيجاد المنشورات السابقة للصورة",
+            "إزالة العلامة المائية",
+            "ترجمة النص الموجود في الصورة"
+          ],
+          "explain_ar": "يتيح معرفة ما إذا كانت الصورة قد نُشرت من قبل، وفي أي سياق."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Un compte « insider » annonce un transfert record. Que faites-vous ?",
+          "answers_fr": [
+            "Vous reprenez l'info en citant le compte",
+            "Vous cherchez une confirmation auprès de sources indépendantes",
+            "Vous attendez qu'il soit retweeté 1 000 fois",
+            "Vous l'ignorez totalement"
+          ],
+          "correct": 2,
+          "explain_fr": "Une info non confirmée se recoupe auprès de sources indépendantes (club, agent, ligue…) avant publication.",
+          "question_ar": "حساب «مُطّلع» يعلن عن صفقة انتقال قياسية. ماذا تفعل؟",
+          "answers_ar": [
+            "أنقل الخبر مع ذكر الحساب",
+            "أبحث عن تأكيد من مصادر مستقلة",
+            "أنتظر أن يُعاد نشره 1000 مرة",
+            "أتجاهله تمامًا"
+          ],
+          "explain_ar": "الخبر غير المؤكد يُقاطَع مع مصادر مستقلة (النادي، الوكيل، الرابطة…) قبل النشر."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Que peuvent révéler les métadonnées (EXIF) d'une photo ?",
+          "answers_fr": [
+            "Uniquement sa taille",
+            "La date, l'appareil et parfois la position GPS",
+            "Le nom du photographe dans tous les cas",
+            "Rien d'utile"
+          ],
+          "correct": 2,
+          "explain_fr": "Quand elles sont conservées, elles donnent date, modèle d'appareil et parfois coordonnées GPS. Les réseaux sociaux les suppriment souvent.",
+          "question_ar": "ماذا يمكن أن تكشف البيانات الوصفية (EXIF) لصورة؟",
+          "answers_ar": [
+            "حجمها فقط",
+            "التاريخ ونوع الجهاز وأحيانًا الموقع الجغرافي",
+            "اسم المصوّر في كل الحالات",
+            "لا شيء مفيد"
+          ],
+          "explain_ar": "عندما تكون محفوظة، تعطي التاريخ وطراز الجهاز وأحيانًا إحداثيات GPS. وغالبًا ما تحذفها شبكات التواصل."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Un compte certifié (badge) sur un réseau social est-il forcément fiable ?",
+          "answers_fr": [
+            "Oui, toujours",
+            "Non, sur certaines plateformes le badge s'achète",
+            "Oui, si le compte a beaucoup d'abonnés",
+            "Oui, s'il publie souvent"
+          ],
+          "correct": 2,
+          "explain_fr": "Sur certaines plateformes, la certification est payante : elle ne garantit ni l'identité ni la fiabilité.",
+          "question_ar": "هل الحساب الموثَّق (بالشارة) على شبكة اجتماعية موثوق بالضرورة؟",
+          "answers_ar": [
+            "نعم، دائمًا",
+            "لا، ففي بعض المنصات تُشترى الشارة",
+            "نعم، إذا كان لديه متابعون كُثر",
+            "نعم، إذا كان ينشر كثيرًا"
+          ],
+          "explain_ar": "في بعض المنصات يكون التوثيق مدفوعًا: لا يضمن الهوية ولا المصداقية."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Une capture d'écran d'un message suffit à prouver qu'il a bien été publié.",
+          "correct": 2,
+          "explain_fr": "Une capture se falsifie en quelques secondes. Cherchez la publication originale ou une version archivée.",
+          "question_ar": "لقطة شاشة لمنشور تكفي لإثبات أنه نُشر فعلًا.",
+          "explain_ar": "يمكن تزوير لقطة الشاشة في ثوانٍ. ابحث عن المنشور الأصلي أو نسخة مؤرشفة منه."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel outil permet de consulter une ancienne version d'une page web ?",
+          "answers_fr": [
+            "La Wayback Machine (Internet Archive)",
+            "Un traitement de texte",
+            "Le mode avion",
+            "Un correcteur d'orthographe"
+          ],
+          "correct": 1,
+          "explain_fr": "La Wayback Machine conserve des copies datées de nombreuses pages, même supprimées depuis.",
+          "question_ar": "أي أداة تتيح الاطلاع على نسخة قديمة من صفحة ويب؟",
+          "answers_ar": [
+            "Wayback Machine (أرشيف الإنترنت)",
+            "برنامج معالجة النصوص",
+            "وضع الطيران",
+            "المدقق الإملائي"
+          ],
+          "explain_ar": "تحتفظ Wayback Machine بنسخ مؤرخة من صفحات كثيرة، حتى المحذوفة منها."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Une vidéo montrerait des incidents « hier soir » dans un stade. Quel indice peut trahir une vidéo ancienne ?",
+          "answers_fr": [
+            "La qualité de l'image",
+            "Des maillots ou sponsors d'une saison passée",
+            "Le nombre de spectateurs",
+            "La durée de la vidéo"
+          ],
+          "correct": 2,
+          "explain_fr": "Maillots, sponsors, panneaux publicitaires ou travaux du stade permettent souvent de dater une vidéo.",
+          "question_ar": "فيديو يُفترض أنه يُظهر أحداثًا «مساء أمس» في ملعب. أي مؤشر قد يكشف أنه قديم؟",
+          "answers_ar": [
+            "جودة الصورة",
+            "أقمصة أو رعاة من موسم سابق",
+            "عدد المتفرجين",
+            "مدة الفيديو"
+          ],
+          "explain_ar": "الأقمصة والرعاة واللوحات الإشهارية أو أشغال الملعب تساعد غالبًا على تأريخ الفيديو."
+        },
+        {
+          "type": "vf",
+          "question_fr": "On peut toujours repérer à l'œil nu une image générée par l'IA.",
+          "correct": 2,
+          "explain_fr": "Certains indices existent (mains, textes, reflets), mais ils ne sont pas infaillibles. Il faut croiser source, contexte et outils.",
+          "question_ar": "يمكن دائمًا كشف الصورة المولَّدة بالذكاء الاصطناعي بالعين المجردة.",
+          "explain_ar": "توجد بعض المؤشرات (اليدان، النصوص، الانعكاسات)، لكنها ليست مضمونة. يجب مقاطعة المصدر والسياق والأدوات."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce qu'un « deepfake » ?",
+          "answers_fr": [
+            "Une vidéo ou un son truqué par IA pour faire dire ou faire quelque chose à une personne",
+            "Un article très long",
+            "Un compte certifié",
+            "Une erreur de traduction"
+          ],
+          "correct": 1,
+          "explain_fr": "Les deepfakes imitent le visage ou la voix d'une personne réelle. Vérifiez toujours la source d'une déclaration choc.",
+          "question_ar": "ما هو «التزييف العميق» (deepfake)؟",
+          "answers_ar": [
+            "فيديو أو تسجيل صوتي مزيّف بالذكاء الاصطناعي ليُنسب إلى شخص قولٌ أو فعل",
+            "مقال طويل جدًا",
+            "حساب موثّق",
+            "خطأ في الترجمة"
+          ],
+          "explain_ar": "يقلّد التزييف العميق وجه شخص حقيقي أو صوته. تحقّق دائمًا من مصدر أي تصريح صادم."
+        }
+      ]
+    },
+    {
+      "id": "ethique",
+      "reco": "ethique",
+      "title_fr": "Journalisme & éthique",
+      "sub_fr": "Écriture, déontologie et bons réflexes",
+      "title_ar": "الصحافة والأخلاقيات",
+      "sub_ar": "الكتابة وآداب المهنة وردود الفعل الصحيحة",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Que signifie une information donnée « en off » ?",
+          "answers_fr": [
+            "Elle peut être publiée avec le nom de la source",
+            "Elle ne doit pas être attribuée à la source, selon l'accord passé",
+            "Elle est forcément fausse",
+            "Elle est réservée aux réseaux sociaux"
+          ],
+          "correct": 2,
+          "explain_fr": "Le « off » engage le journaliste : on ne cite pas la source, selon ce qui a été convenu avec elle.",
+          "question_ar": "ماذا تعني معلومة مُعطاة «خارج التسجيل» (off)؟",
+          "answers_ar": [
+            "يمكن نشرها مع ذكر اسم المصدر",
+            "لا تُنسب إلى المصدر، حسب الاتفاق المبرم",
+            "هي بالضرورة خاطئة",
+            "مخصّصة لشبكات التواصل"
+          ],
+          "explain_ar": "«الأوف» التزام على الصحفي: لا نذكر المصدر، وفق ما تم الاتفاق عليه معه."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Un club vous invite tous frais payés à un match à l'étranger. Bonne pratique ?",
+          "answers_fr": [
+            "Accepter sans le dire",
+            "Refuser ou le signaler clairement au public, selon la charte de votre rédaction",
+            "Accepter et écrire un article élogieux",
+            "Demander un bonus en plus"
+          ],
+          "correct": 2,
+          "explain_fr": "La transparence protège votre indépendance : beaucoup de rédactions refusent, d'autres le mentionnent explicitement.",
+          "question_ar": "نادٍ يدعوك على نفقته لحضور مباراة في الخارج. ما الممارسة الصحيحة؟",
+          "answers_ar": [
+            "القبول دون الإفصاح",
+            "الرفض أو الإفصاح بوضوح للجمهور، حسب ميثاق مؤسستك",
+            "القبول وكتابة مقال مادح",
+            "طلب مكافأة إضافية"
+          ],
+          "explain_ar": "الشفافية تحمي استقلاليتك: كثير من المؤسسات ترفض، وأخرى تذكر ذلك صراحة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Un athlète mineur fait une erreur grave en compétition. Comment le traiter ?",
+          "answers_fr": [
+            "Publier son nom et ses réseaux sociaux",
+            "Traiter les faits avec retenue et protéger le mineur",
+            "Relayer les moqueries en ligne",
+            "Ne jamais en parler"
+          ],
+          "correct": 2,
+          "explain_fr": "Les mineurs bénéficient d'une protection renforcée : on traite l'événement sans les exposer inutilement.",
+          "question_ar": "رياضي قاصر يرتكب خطأً جسيمًا في منافسة. كيف تتعامل مع الأمر؟",
+          "answers_ar": [
+            "نشر اسمه وحساباته على شبكات التواصل",
+            "معالجة الوقائع بتحفّظ وحماية القاصر",
+            "نقل السخرية المنتشرة على الإنترنت",
+            "عدم الحديث عن الأمر أبدًا"
+          ],
+          "explain_ar": "يتمتع القاصرون بحماية معزَّزة: نتناول الحدث دون تعريضهم بلا داعٍ."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Vous avez publié une erreur dans un score ou un nom. Que faire ?",
+          "answers_fr": [
+            "La corriger discrètement sans le dire",
+            "La corriger et le signaler de façon transparente",
+            "Supprimer l'article",
+            "Attendre que personne ne le remarque"
+          ],
+          "correct": 2,
+          "explain_fr": "Corriger visiblement renforce la confiance du public.",
+          "question_ar": "نشرتَ خطأً في نتيجة أو اسم. ماذا تفعل؟",
+          "answers_ar": [
+            "أصحّحه بصمت دون إشارة",
+            "أصحّحه وأشير إلى ذلك بشفافية",
+            "أحذف المقال",
+            "أنتظر ألّا يلاحظه أحد"
+          ],
+          "explain_ar": "التصحيح الظاهر يعزّز ثقة الجمهور."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce que la règle des deux sources ?",
+          "answers_fr": [
+            "Citer deux journalistes",
+            "Confirmer une information par deux sources indépendantes",
+            "Publier sur deux plateformes",
+            "Interviewer deux joueurs"
+          ],
+          "correct": 2,
+          "explain_fr": "Deux sources indépendantes l'une de l'autre réduisent fortement le risque d'erreur.",
+          "question_ar": "ما هي قاعدة المصدرين؟",
+          "answers_ar": [
+            "الاستشهاد بصحفيَّين",
+            "تأكيد المعلومة بمصدرين مستقلين",
+            "النشر على منصتين",
+            "مقابلة لاعبَين"
+          ],
+          "explain_ar": "مصدران مستقلان أحدهما عن الآخر يقلّلان كثيرًا من خطر الخطأ."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce que le droit de réponse ?",
+          "answers_fr": [
+            "Le droit du journaliste de ne pas répondre",
+            "La possibilité pour une personne mise en cause de faire publier sa réponse",
+            "Le droit de répondre aux commentaires",
+            "Une rubrique sportive"
+          ],
+          "correct": 2,
+          "explain_fr": "Une personne nommée ou mise en cause dans un média peut, selon la loi, faire publier sa réponse.",
+          "question_ar": "ما هو حق الرد؟",
+          "answers_ar": [
+            "حق الصحفي في عدم الرد",
+            "إمكانية أن ينشر الشخص المعنيّ بخبر ردَّه",
+            "حق الرد على التعليقات",
+            "ركن رياضي"
+          ],
+          "explain_ar": "يمكن للشخص المذكور أو المتّهم في وسيلة إعلامية، وفق القانون، أن يطلب نشر ردّه."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Reprendre le travail d'un confrère sans le citer est une faute professionnelle.",
+          "correct": 1,
+          "explain_fr": "C'est du plagiat. On cite toujours le média qui a sorti l'information en premier.",
+          "question_ar": "نقل عمل زميل دون ذكره خطأ مهني.",
+          "explain_ar": "هذا انتحال. نذكر دائمًا الوسيلة الإعلامية التي نشرت الخبر أولًا."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "À quelles questions de base une information doit-elle répondre ?",
+          "answers_fr": [
+            "Qui, quoi, où, quand, pourquoi (et comment)",
+            "Combien, pour qui, avec quoi",
+            "Seulement qui et quoi",
+            "Il n'y a pas de règle"
+          ],
+          "correct": 1,
+          "explain_fr": "Ce sont les « 5 W » (Who, What, Where, When, Why), auxquels on ajoute souvent « comment ».",
+          "question_ar": "ما الأسئلة الأساسية التي يجب أن يجيب عنها الخبر؟",
+          "answers_ar": [
+            "من، ماذا، أين، متى، لماذا (وكيف)",
+            "كم، لمن، بماذا",
+            "من وماذا فقط",
+            "لا توجد قاعدة"
+          ],
+          "explain_ar": "إنها «الأسئلة الخمسة» (من، ماذا، أين، متى، لماذا)، ويُضاف إليها غالبًا «كيف»."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "La « pyramide inversée », c'est…",
+          "answers_fr": [
+            "Commencer par l'information la plus importante",
+            "Garder le résultat du match pour la fin",
+            "Écrire en majuscules",
+            "Un schéma tactique"
+          ],
+          "correct": 1,
+          "explain_fr": "On donne l'essentiel dès le début : le lecteur pressé repart informé, même s'il ne lit pas tout.",
+          "question_ar": "«الهرم المقلوب» هو…",
+          "answers_ar": [
+            "البدء بالمعلومة الأهم",
+            "ترك نتيجة المباراة للنهاية",
+            "الكتابة بأحرف كبيرة",
+            "خطة تكتيكية"
+          ],
+          "explain_ar": "نقدّم الأساس منذ البداية: القارئ المستعجل يغادر وهو على علم، حتى لو لم يقرأ كل شيء."
+        },
+        {
+          "type": "vf",
+          "question_fr": "On peut modifier librement les propos d'une interview pour la rendre plus percutante.",
+          "correct": 2,
+          "explain_fr": "On peut raccourcir ou réorganiser, sans jamais trahir le sens ni inventer des propos.",
+          "question_ar": "يمكن تعديل أقوال المقابلة بحرية لجعلها أكثر إثارة.",
+          "explain_ar": "يمكن الاختصار أو إعادة الترتيب، دون تحريف المعنى أو اختلاق أقوال أبدًا."
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "reco": "photo-sport",
+      "title_fr": "Photographie",
+      "sub_fr": "Réglages, objectifs et éthique de l'image",
+      "title_ar": "التصوير الفوتوغرافي",
+      "sub_ar": "الإعدادات والعدسات وأخلاقيات الصورة",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Pour figer un sprinteur en pleine course, quelle vitesse d'obturation choisir ?",
+          "answers_fr": [
+            "1/30 s",
+            "1/1000 s ou plus rapide",
+            "1 seconde",
+            "Peu importe"
+          ],
+          "correct": 2,
+          "explain_fr": "Une vitesse rapide (1/1000 s et au-delà) fige le mouvement ; les vitesses lentes donnent du flou de bougé.",
+          "question_ar": "لتجميد عدّاء أثناء الركض، ما سرعة الغالق المناسبة؟",
+          "answers_ar": [
+            "1/30 ثانية",
+            "1/1000 ثانية أو أسرع",
+            "ثانية واحدة",
+            "لا يهم"
+          ],
+          "explain_ar": "السرعة العالية (1/1000 ثانية فأكثر) تجمّد الحركة؛ أما السرعات البطيئة فتُحدث ضبابية."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Peut-on retoucher une photo de presse pour supprimer un élément gênant ?",
+          "answers_fr": [
+            "Oui, si c'est plus joli",
+            "Oui, si personne ne le voit",
+            "Non : on peut ajuster lumière et contraste, mais pas modifier le contenu",
+            "Oui, avec l'accord du sujet"
+          ],
+          "correct": 3,
+          "explain_fr": "En photojournalisme, ajouter ou supprimer un élément trompe le public. Seuls les réglages globaux sont acceptés.",
+          "question_ar": "هل يمكن تعديل صورة صحفية لحذف عنصر مزعج؟",
+          "answers_ar": [
+            "نعم، إذا صارت أجمل",
+            "نعم، إذا لم يلاحظ أحد",
+            "لا: يمكن ضبط الإضاءة والتباين، لكن لا يجوز تغيير المحتوى",
+            "نعم، بموافقة الشخص المصوَّر"
+          ],
+          "explain_ar": "في التصوير الصحفي، إضافة عنصر أو حذفه تضليل للجمهور. تُقبل فقط التعديلات العامة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Que permet une grande ouverture (petit chiffre, par exemple f/2.8) ?",
+          "answers_fr": [
+            "Plus de lumière et un arrière-plan flou",
+            "Moins de lumière et tout net",
+            "Un zoom plus puissant",
+            "Rien de particulier"
+          ],
+          "correct": 1,
+          "explain_fr": "Une grande ouverture laisse entrer plus de lumière et isole le sujet sur un fond flou.",
+          "question_ar": "ماذا تتيح فتحة العدسة الواسعة (رقم صغير، مثل f/2.8)؟",
+          "answers_ar": [
+            "ضوء أكثر وخلفية ضبابية",
+            "ضوء أقل وكل شيء واضح",
+            "تقريب أقوى",
+            "لا شيء خاص"
+          ],
+          "explain_ar": "الفتحة الواسعة تُدخل ضوءًا أكثر وتعزل الموضوع عن خلفية ضبابية."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel objectif est le plus utilisé au bord d'un terrain de football ?",
+          "answers_fr": [
+            "Un fisheye",
+            "Un téléobjectif (300 ou 400 mm par exemple)",
+            "Un objectif macro",
+            "Un ultra grand-angle 14 mm"
+          ],
+          "correct": 2,
+          "explain_fr": "Le téléobjectif permet de « rapprocher » l'action qui se déroule loin du photographe.",
+          "question_ar": "أي عدسة هي الأكثر استعمالًا على حافة ملعب كرة القدم؟",
+          "answers_ar": [
+            "عين السمكة",
+            "عدسة مقرِّبة (300 أو 400 ملم مثلًا)",
+            "عدسة ماكرو",
+            "عدسة واسعة جدًا 14 ملم"
+          ],
+          "explain_ar": "العدسة المقرِّبة «تُقرّب» الحركة التي تجري بعيدًا عن المصوّر."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Monter les ISO rend l'appareil plus sensible à la lumière, mais ajoute du bruit (grain).",
+          "correct": 1,
+          "explain_fr": "C'est le compromis : en salle ou de nuit, un peu de grain vaut mieux qu'une photo floue.",
+          "question_ar": "رفع ISO يجعل الجهاز أكثر حساسية للضوء، لكنه يضيف تشويشًا (حبيبات).",
+          "explain_ar": "هذه هي المعادلة: في القاعة أو ليلًا، قليل من الحبيبات أفضل من صورة ضبابية."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel mode d'autofocus utiliser pour suivre un joueur en mouvement ?",
+          "answers_fr": [
+            "Ponctuel (AF-S / One Shot)",
+            "Continu (AF-C / AI Servo)",
+            "Manuel uniquement",
+            "Aucun"
+          ],
+          "correct": 2,
+          "explain_fr": "L'autofocus continu ajuste la mise au point en permanence tant que vous suivez le sujet.",
+          "question_ar": "أي وضع تركيز تلقائي تستخدم لمتابعة لاعب متحرّك؟",
+          "answers_ar": [
+            "الأحادي (AF-S / One Shot)",
+            "المستمر (AF-C / AI Servo)",
+            "اليدوي فقط",
+            "لا شيء"
+          ],
+          "explain_ar": "التركيز التلقائي المستمر يضبط الوضوح باستمرار ما دمت تتابع الموضوع."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel est l'intérêt principal du format RAW ?",
+          "answers_fr": [
+            "Des fichiers plus légers",
+            "Plus de marge pour corriger l'exposition et les couleurs",
+            "Il est obligatoire pour publier",
+            "Il ajoute un filigrane"
+          ],
+          "correct": 2,
+          "explain_fr": "Le RAW garde toutes les données du capteur. Mais il est lourd : en match, beaucoup de photographes envoient du JPEG pour aller vite.",
+          "question_ar": "ما الفائدة الأساسية لصيغة RAW؟",
+          "answers_ar": [
+            "ملفات أخف",
+            "هامش أكبر لتصحيح التعريض والألوان",
+            "إجبارية للنشر",
+            "تضيف علامة مائية"
+          ],
+          "explain_ar": "تحتفظ صيغة RAW بكل بيانات المستشعر. لكنها ثقيلة: أثناء المباراة، يرسل كثير من المصورين ملفات JPEG لربح الوقت."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Que doit contenir la légende d'une photo de presse ?",
+          "answers_fr": [
+            "Seulement le nom du photographe",
+            "Qui, quoi, où, quand, et le crédit photo",
+            "Un emoji",
+            "Les réglages de l'appareil"
+          ],
+          "correct": 2,
+          "explain_fr": "Une légende précise identifie les personnes, le lieu, la date et l'auteur de la photo.",
+          "question_ar": "ماذا يجب أن يتضمن تعليق الصورة الصحفية؟",
+          "answers_ar": [
+            "اسم المصوّر فقط",
+            "من، ماذا، أين، متى، واسم صاحب الصورة",
+            "رمزًا تعبيريًا",
+            "إعدادات الجهاز"
+          ],
+          "explain_ar": "التعليق الدقيق يحدد الأشخاص والمكان والتاريخ وصاحب الصورة."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Le flash est en général autorisé pendant les compétitions en salle.",
+          "correct": 2,
+          "explain_fr": "Il est le plus souvent interdit car il gêne les athlètes (gymnastique, basket…). Vérifiez toujours le règlement de l'organisateur.",
+          "question_ar": "الفلاش مسموح به عمومًا خلال المنافسات داخل القاعات.",
+          "explain_ar": "غالبًا ما يُمنع لأنه يزعج الرياضيين (الجمباز، كرة السلة…). تحقّق دائمًا من نظام الجهة المنظِّمة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce qu'un « filé » en photo de sport ?",
+          "answers_fr": [
+            "Une photo floue ratée",
+            "Suivre le sujet avec une vitesse lente : sujet net, fond flou en mouvement",
+            "Une photo en noir et blanc",
+            "Une série de photos"
+          ],
+          "correct": 2,
+          "explain_fr": "Le filé donne une forte impression de vitesse, idéal pour le cyclisme ou le sport automobile.",
+          "question_ar": "ما هو «التتبّع» (panning) في التصوير الرياضي؟",
+          "answers_ar": [
+            "صورة ضبابية فاشلة",
+            "متابعة الموضوع بسرعة غالق بطيئة: موضوع واضح وخلفية ضبابية متحركة",
+            "صورة بالأبيض والأسود",
+            "سلسلة صور"
+          ],
+          "explain_ar": "يعطي التتبّع إحساسًا قويًا بالسرعة، وهو مثالي لسباقات الدراجات والسيارات."
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "reco": "camera",
+      "title_fr": "Caméra & prise de vue",
+      "sub_fr": "Cadrage, réglages et son pour caméramans et JRI",
+      "title_ar": "الكاميرا والتصوير",
+      "sub_ar": "التأطير والإعدادات والصوت لمصوري الكاميرا",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Que dit la règle des tiers ?",
+          "answers_fr": [
+            "Filmer un tiers du temps",
+            "Utiliser trois caméras",
+            "Placer le sujet sur les lignes ou intersections qui divisent l'image en trois",
+            "Garder un tiers de l'image noir"
+          ],
+          "correct": 3,
+          "explain_fr": "Placer le sujet sur ces lignes donne une composition plus équilibrée et dynamique qu'un sujet toujours centré.",
+          "question_ar": "ماذا تقول قاعدة الأثلاث؟",
+          "answers_ar": [
+            "التصوير ثلث الوقت",
+            "استخدام ثلاث كاميرات",
+            "وضع الموضوع على الخطوط أو التقاطعات التي تقسم الصورة إلى ثلاثة",
+            "ترك ثلث الصورة أسود"
+          ],
+          "explain_ar": "وضع الموضوع على هذه الخطوط يعطي تكوينًا أكثر توازنًا وحيوية من موضوع في الوسط دائمًا."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce que la « règle des 180° » ?",
+          "answers_fr": [
+            "Tourner la caméra à 180° à chaque plan",
+            "Rester du même côté de l'axe de l'action pour garder les directions cohérentes",
+            "Filmer 180 images par seconde",
+            "Monter 180 plans par minute"
+          ],
+          "correct": 2,
+          "explain_fr": "Franchir l'axe inverse les directions à l'écran : les équipes semblent changer de sens et le spectateur est perdu.",
+          "question_ar": "ما هي «قاعدة 180 درجة»؟",
+          "answers_ar": [
+            "تدوير الكاميرا 180 درجة في كل لقطة",
+            "البقاء في الجهة نفسها من محور الحركة للحفاظ على اتجاهات منسجمة",
+            "التصوير بـ180 صورة في الثانية",
+            "مونتاج 180 لقطة في الدقيقة"
+          ],
+          "explain_ar": "تجاوز المحور يعكس الاتجاهات على الشاشة: يبدو أن الفريقين غيّرا اتجاههما فيضيع المشاهد."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "À quoi sert la balance des blancs ?",
+          "answers_fr": [
+            "À obtenir des couleurs fidèles selon la lumière",
+            "À régler le niveau du son",
+            "À stabiliser le trépied",
+            "À augmenter le contraste"
+          ],
+          "correct": 1,
+          "explain_fr": "Lumière du jour, projecteurs, néons : chaque source a sa couleur. La balance des blancs la corrige.",
+          "question_ar": "ما فائدة توازن الأبيض؟",
+          "answers_ar": [
+            "الحصول على ألوان صحيحة حسب الإضاءة",
+            "ضبط مستوى الصوت",
+            "تثبيت الحامل الثلاثي",
+            "زيادة التباين"
+          ],
+          "explain_ar": "ضوء النهار، الكشافات، مصابيح النيون: لكل مصدر لونه. وتوازن الأبيض يصحّحه."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Pour un ralenti fluide, à quelle cadence faut-il filmer ?",
+          "answers_fr": [
+            "24 ou 25 images par seconde",
+            "50, 60 images par seconde ou plus",
+            "10 images par seconde",
+            "1 image par seconde"
+          ],
+          "correct": 2,
+          "explain_fr": "On filme à 50, 60 ou 100 i/s, puis on lit la vidéo à 25 i/s : le mouvement est ralenti sans saccades.",
+          "question_ar": "لتصوير لقطة بطيئة سلسة، بأي معدل إطارات يجب التصوير؟",
+          "answers_ar": [
+            "24 أو 25 إطارًا في الثانية",
+            "50 أو 60 إطارًا في الثانية أو أكثر",
+            "10 إطارات في الثانية",
+            "إطار واحد في الثانية"
+          ],
+          "explain_ar": "نصوّر بـ50 أو 60 أو 100 إطار في الثانية، ثم نعرض الفيديو بـ25: تتباطأ الحركة دون تقطّع."
+        },
+        {
+          "type": "vf",
+          "question_fr": "En interview, on laisse de l'espace dans la direction du regard de la personne.",
+          "correct": 1,
+          "explain_fr": "Cet « air » devant le regard rend le cadre naturel. Sans lui, la personne semble coincée contre le bord.",
+          "question_ar": "في المقابلة، نترك فراغًا في اتجاه نظر الشخص.",
+          "explain_ar": "هذا الفراغ أمام النظر يجعل الإطار طبيعيًا. ودونه يبدو الشخص محشورًا عند حافة الصورة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "À quoi sert l'affichage « zebra » sur une caméra ?",
+          "answers_fr": [
+            "À repérer les zones surexposées",
+            "À passer en noir et blanc",
+            "À mesurer le son",
+            "À faire la mise au point"
+          ],
+          "correct": 1,
+          "explain_fr": "Les rayures apparaissent sur les zones trop claires : on baisse l'exposition jusqu'à ce qu'elles disparaissent du visage.",
+          "question_ar": "ما فائدة عرض «الحمار الوحشي» (zebra) في الكاميرا؟",
+          "answers_ar": [
+            "تحديد المناطق المفرطة في التعريض",
+            "التحويل إلى الأبيض والأسود",
+            "قياس الصوت",
+            "ضبط التركيز"
+          ],
+          "explain_ar": "تظهر الخطوط على المناطق الشديدة الإضاءة: نخفّض التعريض حتى تختفي من الوجه."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel micro choisir pour une interview dans un stade bruyant ?",
+          "answers_fr": [
+            "Le micro intégré de la caméra",
+            "Un micro-cravate ou un micro main près de la bouche",
+            "Aucun micro",
+            "Un micro posé au sol à 5 mètres"
+          ],
+          "correct": 2,
+          "explain_fr": "Plus le micro est près de la bouche, plus la voix domine le bruit ambiant.",
+          "question_ar": "أي ميكروفون تختار لمقابلة في ملعب صاخب؟",
+          "answers_ar": [
+            "الميكروفون المدمج في الكاميرا",
+            "ميكروفون لاقط أو ميكروفون يدوي قرب الفم",
+            "بدون ميكروفون",
+            "ميكروفون موضوع على الأرض على بعد 5 أمتار"
+          ],
+          "explain_ar": "كلما اقترب الميكروفون من الفم، طغى الصوت على ضجيج المحيط."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Il est conseillé de tenir chaque plan d'illustration au moins 10 secondes.",
+          "correct": 1,
+          "explain_fr": "Le monteur a ainsi assez de matière pour couper au bon moment, avant et après le mouvement.",
+          "question_ar": "يُنصح بتثبيت كل لقطة توضيحية 10 ثوانٍ على الأقل.",
+          "explain_ar": "هكذا يجد المونتير مادة كافية للقطع في اللحظة المناسبة، قبل الحركة وبعدها."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Que signifie « JRI » ?",
+          "answers_fr": [
+            "Journaliste reporter d'images",
+            "Juge de rencontre internationale",
+            "Journal radio intégré",
+            "Jeu de réglages image"
+          ],
+          "correct": 1,
+          "explain_fr": "Le JRI est un journaliste qui filme lui-même ses reportages, souvent seul sur le terrain.",
+          "question_ar": "ماذا يعني «JRI»؟",
+          "answers_ar": [
+            "صحفي مصوّر (Journaliste reporter d'images)",
+            "حكم مباراة دولية",
+            "نشرة إذاعية مدمجة",
+            "مجموعة إعدادات الصورة"
+          ],
+          "explain_ar": "الـJRI صحفي يصوّر روبورتاجاته بنفسه، وغالبًا ما يكون وحيدًا في الميدان."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce qu'un panoramique ?",
+          "answers_fr": [
+            "Une rotation de la caméra sur son axe, horizontalement",
+            "Un zoom avant",
+            "Un plan fixe",
+            "Un changement d'objectif"
+          ],
+          "correct": 1,
+          "explain_fr": "Le panoramique suit l'action ou révèle un décor. Il doit être lent, fluide et avoir un début et une fin.",
+          "question_ar": "ما هي الحركة البانورامية؟",
+          "answers_ar": [
+            "دوران الكاميرا حول محورها أفقيًا",
+            "تقريب إلى الأمام",
+            "لقطة ثابتة",
+            "تغيير العدسة"
+          ],
+          "explain_ar": "تتابع الحركة البانورامية الفعل أو تكشف المكان. يجب أن تكون بطيئة وسلسة ولها بداية ونهاية."
+        }
+      ]
+    },
+    {
+      "id": "montage",
+      "reco": "montage",
+      "title_fr": "Montage vidéo",
+      "sub_fr": "Coupes, son, couleurs et export",
+      "title_ar": "المونتاج",
+      "sub_ar": "القطع والصوت والألوان والتصدير",
+      "questions": [
+        {
+          "type": "qcm",
+          "question_fr": "Au montage, à quoi sert un plan de coupe ?",
+          "answers_fr": [
+            "À couper le son",
+            "À masquer une coupe ou relier deux plans sans saut visible",
+            "À raccourcir le générique",
+            "À changer de format"
+          ],
+          "correct": 2,
+          "explain_fr": "Un plan de coupe (public, banc de touche, détail) évite le « jump cut » et fluidifie le récit.",
+          "question_ar": "في المونتاج، ما فائدة لقطة القطع؟",
+          "answers_ar": [
+            "قطع الصوت",
+            "إخفاء قطع أو الربط بين لقطتين دون قفزة ظاهرة",
+            "تقصير الشارة",
+            "تغيير الصيغة"
+          ],
+          "explain_ar": "لقطة القطع (الجمهور، دكة البدلاء، تفصيل) تتفادى «القفزة» وتجعل السرد أكثر سلاسة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce qu'un « jump cut » ?",
+          "answers_fr": [
+            "Une coupe entre deux plans presque identiques, qui crée un saut visible",
+            "Un fondu enchaîné",
+            "Un effet sonore",
+            "Un générique de fin"
+          ],
+          "correct": 1,
+          "explain_fr": "Parfois voulu sur les réseaux, il est à éviter dans un reportage classique : on le masque par un plan de coupe.",
+          "question_ar": "ما هي «القفزة» (jump cut)؟",
+          "answers_ar": [
+            "قطع بين لقطتين متشابهتين تقريبًا يُحدث قفزة ظاهرة",
+            "انتقال تدريجي",
+            "مؤثر صوتي",
+            "شارة النهاية"
+          ],
+          "explain_ar": "قد تكون مقصودة على شبكات التواصل، لكن يجب تفاديها في الروبورتاج الكلاسيكي: نخفيها بلقطة قطع."
+        },
+        {
+          "type": "vf",
+          "question_fr": "Pour les réseaux sociaux, il est utile d'ajouter des sous-titres.",
+          "correct": 1,
+          "explain_fr": "Une grande partie des vidéos est regardée sans le son, surtout sur mobile.",
+          "question_ar": "بالنسبة لشبكات التواصل، من المفيد إضافة ترجمة نصية.",
+          "explain_ar": "نسبة كبيرة من الفيديوهات تُشاهَد بلا صوت، خاصة على الهاتف."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel format d'image choisir pour une vidéo verticale ?",
+          "answers_fr": [
+            "16:9",
+            "9:16",
+            "4:3",
+            "21:9"
+          ],
+          "correct": 2,
+          "explain_fr": "Le 9:16 remplit l'écran d'un téléphone tenu à la verticale (Reels, TikTok, Shorts).",
+          "question_ar": "أي مقاس صورة تختار لفيديو عمودي؟",
+          "answers_ar": [
+            "16:9",
+            "9:16",
+            "4:3",
+            "21:9"
+          ],
+          "explain_ar": "مقاس 9:16 يملأ شاشة الهاتف الممسوك عموديًا (Reels، TikTok، Shorts)."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Que sont les « rushes » ?",
+          "answers_fr": [
+            "Les images brutes tournées, avant le montage",
+            "Les effets spéciaux",
+            "La musique",
+            "La version finale"
+          ],
+          "correct": 1,
+          "explain_fr": "On visionne et on trie tous les rushes avant de commencer à monter.",
+          "question_ar": "ما هي «المادة الخام» (rushes)؟",
+          "answers_ar": [
+            "الصور المصوَّرة الخام قبل المونتاج",
+            "المؤثرات الخاصة",
+            "الموسيقى",
+            "النسخة النهائية"
+          ],
+          "explain_ar": "نشاهد كل المادة الخام ونفرزها قبل بدء المونتاج."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "À quoi sert l'étalonnage ?",
+          "answers_fr": [
+            "À harmoniser et corriger les couleurs et la lumière des plans",
+            "À couper les plans",
+            "À ajouter des sous-titres",
+            "À compresser le son"
+          ],
+          "correct": 1,
+          "explain_fr": "L'étalonnage donne une image cohérente d'un plan à l'autre, même tournés à des moments différents.",
+          "question_ar": "ما فائدة تصحيح الألوان (étalonnage)؟",
+          "answers_ar": [
+            "توحيد ألوان اللقطات وإضاءتها وتصحيحها",
+            "قطع اللقطات",
+            "إضافة ترجمة نصية",
+            "ضغط الصوت"
+          ],
+          "explain_ar": "يعطي تصحيح الألوان صورة منسجمة من لقطة إلى أخرى، حتى لو صُوّرت في أوقات مختلفة."
+        },
+        {
+          "type": "vf",
+          "question_fr": "On peut utiliser n'importe quelle musique trouvée en ligne dans un reportage publié.",
+          "correct": 2,
+          "explain_fr": "La musique est protégée par le droit d'auteur. Utilisez une musique libre de droits ou sous licence.",
+          "question_ar": "يمكن استعمال أي موسيقى موجودة على الإنترنت في روبورتاج منشور.",
+          "explain_ar": "الموسيقى محمية بحقوق المؤلف. استعمل موسيقى حرة الحقوق أو مرخّصة."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Qu'est-ce qu'un « J-cut » ?",
+          "answers_fr": [
+            "Le son du plan suivant commence avant son image",
+            "L'image se fige",
+            "On coupe tout le son",
+            "L'image est inversée"
+          ],
+          "correct": 1,
+          "explain_fr": "Le son annonce le plan suivant et rend la transition naturelle. L'inverse s'appelle un « L-cut ».",
+          "question_ar": "ما هو «J-cut»؟",
+          "answers_ar": [
+            "صوت اللقطة التالية يبدأ قبل صورتها",
+            "تتجمّد الصورة",
+            "يُقطع الصوت كليًا",
+            "تنقلب الصورة"
+          ],
+          "explain_ar": "يمهّد الصوت للّقطة التالية ويجعل الانتقال طبيعيًا. والعكس يُسمّى «L-cut»."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel niveau viser pour une voix dans un montage pour le web ?",
+          "answers_fr": [
+            "Autour de -12 dB, sans jamais dépasser 0 dB",
+            "0 dB en permanence",
+            "-40 dB",
+            "+10 dB"
+          ],
+          "correct": 1,
+          "explain_fr": "Au-delà de 0 dB, le son sature et devient inutilisable. La musique reste nettement sous la voix.",
+          "question_ar": "ما المستوى المطلوب للصوت البشري في مونتاج موجّه للويب؟",
+          "answers_ar": [
+            "حوالي -12 ديسيبل، دون تجاوز 0 ديسيبل أبدًا",
+            "0 ديسيبل باستمرار",
+            "-40 ديسيبل",
+            "+10 ديسيبل"
+          ],
+          "explain_ar": "فوق 0 ديسيبل يتشبّع الصوت ويصبح غير قابل للاستعمال. وتبقى الموسيقى أخفض بوضوح من الصوت البشري."
+        },
+        {
+          "type": "qcm",
+          "question_fr": "Quel format d'export est le plus courant pour le web ?",
+          "answers_fr": [
+            "MP4 (H.264)",
+            "WAV",
+            "JPEG",
+            "PDF"
+          ],
+          "correct": 1,
+          "explain_fr": "Le MP4 en H.264 est lu partout : navigateurs, téléphones et réseaux sociaux.",
+          "question_ar": "ما صيغة التصدير الأكثر شيوعًا للويب؟",
+          "answers_ar": [
+            "MP4 (H.264)",
+            "WAV",
+            "JPEG",
+            "PDF"
+          ],
+          "explain_ar": "صيغة MP4 بترميز H.264 تُقرأ في كل مكان: المتصفحات والهواتف وشبكات التواصل."
+        }
+      ]
+    }
+  ]
+}
